@@ -41,15 +41,6 @@ const workData = [
     liveUrl: 'https://www.dubdubai.com',
   },
   {
-    id: 'onescreen',
-    title: 'OneScreen',
-    category: 'EdTech',
-    year: "'25",
-    image: '/onescreen/cover.webp',
-    caseStudy: '/case-studies/onescreen',
-    liveUrl: 'https://www.onescreensolutions.com/en/',
-  },
-  {
     id: 'ican',
     title: 'iCan',
     category: 'EdTech',

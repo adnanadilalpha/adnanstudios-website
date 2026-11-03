@@ -30,15 +30,9 @@ const targets = [
     waitForText: 'Property for Sale|AED',
   },
   {
-    slug: 'onescreen',
-    url: 'https://www.onescreensolutions.com/en/',
-    brandBg: '#0a1628',
-  },
-  {
     slug: 'quizwiz',
     url: 'https://quizwiz2.onescreensolutions.com/',
     brandBg: '#0c1a2e',
-    coverOnly: false,
   },
 ]
 

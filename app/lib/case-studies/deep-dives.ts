@@ -29,8 +29,8 @@ Zero Handoff mattered because those states are easy to lose in translation. A se
 That is why the product narrative emphasizes inputs teachers recognize—text, a URL, or a PDF—and an editable middle stage before export. The AI is a draft engine, not an authority. Design choices around review, formats, and library reuse exist to keep educators in control of assessment quality.`,
     },
     {
-      heading: 'OneScreen context without over-claiming',
-      body: `QuizWiz sits inside OneScreen’s broader education software suite. That relationship matters for positioning, but this case study only claims what is confirmed for QuizWiz itself: the generation workflow, roughly 60,000 monthly visits, a 4.7 rating, and the client perspective from OneScreen CTO Muhammad Ashar. Broader OneScreen suite metrics belong on the OneScreen case study and remain TODO where unknown.
+      heading: 'Client context without over-claiming',
+      body: `QuizWiz was built for OneScreen. That client relationship matters for positioning, but this case study only claims what is confirmed for QuizWiz itself: the generation workflow, roughly 60,000 monthly visits, a 4.7 rating, and the client perspective from OneScreen CTO Muhammad Ashar.
 
 The one-month timeline for the documented design engagement forced prioritization. Feature prioritisation focused on the ingest-edit-export loop rather than expanding into every possible classroom workflow on day one.`,
     },
@@ -73,24 +73,6 @@ Image capture for this case study uses branded placeholders because the previous
     {
       heading: 'Quotes and metrics policy',
       body: `The Product Team quote already stored in this repository is retained. Numeric claims such as trust-score percentages or session duration from older copy are not restated as facts here; they are listed as TODOs pending confirmation. What remains firmly in scope: UK mental-health context, CTO + Product Designer ownership, Flutter web delivery, and a fast path to beta.`,
-    },
-  ],
-  onescreen: [
-    {
-      heading: 'Parent company vs product case studies',
-      body: `OneScreen is an edtech and display company. QuizWiz is one product in its software suite. Buyers may arrive through hardware procurement or through classroom software. This case study exists to make that relationship clear without pretending that every OneScreen surface was designed by Adnan Studios.
-
-Confirmed narrative today: OneScreen is the client behind QuizWiz; QuizWiz has documented outcomes on its own page; Muhammad Ashar (CTO, OneScreen) provided the QuizWiz quote used elsewhere on the site. Anything beyond that—other apps, timelines, suite-wide metrics—is explicitly TODO.`,
-    },
-    {
-      heading: 'Designing inside a hardware-plus-software story',
-      body: `OneScreen’s public education site presents interactive boards and classroom apps together. Product design for suite software has to feel compatible with that story: tools that save prep time, work with classroom workflows, and do not require teachers to abandon Google Forms or Classroom. QuizWiz’s export path is the clearest example of that philosophy in confirmed work.
-
-Screens captured from the public OneScreen education site illustrate brand and suite context. They are not a substitute for internal product metrics Adnan still needs to supply for non-QuizWiz scope.`,
-    },
-    {
-      heading: 'How to read the TODOs',
-      body: `TODOs on this page are invitations for Adnan to document additional scope safely. Until then, the page should help visitors understand the OneScreen relationship and navigate to the QuizWiz case study for verified results. That is better for search quality than inventing a broader portfolio claim.`,
     },
   ],
   'pencils-before-pixels': [

@@ -101,7 +101,7 @@ export const quizwiz: CaseStudyData = {
         'The scoped design engagement recorded for this case study is one month. [TODO: confirm exact calendar dates from Adnan]',
     },
   ],
-  relatedSlugs: ['onescreen', 'deaftawk', 'pencils-before-pixels'],
+  relatedSlugs: ['deaftawk', 'pencils-before-pixels', 'moodia'],
   liveUrl: 'https://quizwiz2.onescreensolutions.com/',
   coverImage: '/quizwiz/cover.webp',
   coverImageAlt: 'QuizWiz AI quiz generator product cover with desktop and mobile frames',

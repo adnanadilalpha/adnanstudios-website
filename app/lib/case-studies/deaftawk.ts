@@ -97,7 +97,7 @@ export const deaftawk: CaseStudyData = {
         'Publicly known outcomes include 68,000+ users, 3,200+ interpreters, US$1.5M FY23 revenue, and interpreter wait time reduced from about 60 minutes to under 30 seconds.',
     },
   ],
-  relatedSlugs: ['quizwiz', 'moodia', 'onescreen'],
+  relatedSlugs: ['quizwiz', 'moodia', 'pencils-before-pixels'],
   liveUrl: 'https://b2b.deaftawk.com/signup',
   coverImage: '/images/deaftawk.webp',
   coverImageAlt:

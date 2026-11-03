@@ -86,7 +86,6 @@ export function Footer({ onContactClick }: FooterProps) {
     { name: 'QuizWiz', href: '/case-studies/quizwiz' },
     { name: 'MWS', href: '/case-studies/stock' },
     { name: 'Moodia', href: '/case-studies/moodia' },
-    { name: 'OneScreen', href: '/case-studies/onescreen' },
     { name: 'Pencils Before Pixels', href: '/case-studies/pencils-before-pixels' },
     { name: 'DubDubai', href: '/case-studies/dubdubai' },
     { name: 'Hourcess', href: '/case-studies/hourcess' },

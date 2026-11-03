@@ -43,7 +43,6 @@ export const caseStudySlugs = [
   'quizwiz',
   'stock',
   'moodia',
-  'onescreen',
   'pencils-before-pixels',
   'dubdubai',
   'hourcess',

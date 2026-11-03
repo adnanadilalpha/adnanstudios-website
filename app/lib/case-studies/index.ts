@@ -3,7 +3,6 @@ import { deaftawk } from './deaftawk'
 import { quizwiz } from './quizwiz'
 import { stock } from './stock'
 import { moodia } from './moodia'
-import { onescreen } from './onescreen'
 import { pencilsBeforePixels } from './pencils-before-pixels'
 import { dubdubai } from './dubdubai'
 import { hourcess } from './hourcess'
@@ -22,7 +21,6 @@ export const caseStudies: Record<string, CaseStudyData> = {
   quizwiz,
   stock,
   moodia,
-  onescreen,
   'pencils-before-pixels': pencilsBeforePixels,
   dubdubai,
   hourcess,
@@ -33,7 +31,6 @@ export const caseStudyList: CaseStudyData[] = [
   quizwiz,
   stock,
   moodia,
-  onescreen,
   pencilsBeforePixels,
   dubdubai,
   hourcess,

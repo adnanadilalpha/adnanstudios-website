@@ -90,7 +90,7 @@ export const pencilsBeforePixels: CaseStudyData = {
       answer: 'https://www.pencilsbeforepixels.org/',
     },
   ],
-  relatedSlugs: ['quizwiz', 'onescreen', 'deaftawk'],
+  relatedSlugs: ['quizwiz', 'deaftawk', 'moodia'],
   liveUrl: 'https://www.pencilsbeforepixels.org/',
   coverImage: '/pencils-before-pixels/cover.webp',
   coverImageAlt:

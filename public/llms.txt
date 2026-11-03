@@ -52,7 +52,6 @@
 - QuizWiz case study: https://adnanstudios.com/case-studies/quizwiz
 - MWS case study: https://adnanstudios.com/case-studies/stock
 - Moodia case study: https://adnanstudios.com/case-studies/moodia
-- OneScreen case study: https://adnanstudios.com/case-studies/onescreen
 - Pencils Before Pixels case study (WD Awards nominee): https://adnanstudios.com/case-studies/pencils-before-pixels
 - DubDubai case study: https://adnanstudios.com/case-studies/dubdubai
 - Hourcess case study (studio iOS product): https://adnanstudios.com/case-studies/hourcess

@@ -22,7 +22,6 @@ interface HeroProps {
 const clients = [
   'DeafTawk',
   'QuizWiz',
-  'OneScreen',
   'Pencils Before Pixels',
   'DubDubai',
   'Hourcess',
