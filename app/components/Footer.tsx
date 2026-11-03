@@ -74,9 +74,10 @@ export function Footer({ onContactClick }: FooterProps) {
   ];
 
   const indexLinks = [
+    { name: 'Studio', href: '/#about' },
     { name: 'Case studies', href: '/case-studies' },
     { name: 'Insights', href: '/insights' },
-    { name: 'Packages', href: '/#packages' },
+    { name: 'Pricing', href: '/#packages' },
     { name: 'FAQ', href: '/#faq' },
   ]
 
@@ -85,6 +86,10 @@ export function Footer({ onContactClick }: FooterProps) {
     { name: 'QuizWiz', href: '/case-studies/quizwiz' },
     { name: 'MWS', href: '/case-studies/stock' },
     { name: 'Moodia', href: '/case-studies/moodia' },
+    { name: 'OneScreen', href: '/case-studies/onescreen' },
+    { name: 'Pencils Before Pixels', href: '/case-studies/pencils-before-pixels' },
+    { name: 'DubDubai', href: '/case-studies/dubdubai' },
+    { name: 'Hourcess', href: '/case-studies/hourcess' },
   ];
 
   const statusRows: Array<{

@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Navigation } from './Navigation';
 import { Hero } from './Hero';
 import { MetricStrip } from './visual/MetricStrip';
+import { StudioGlance } from './StudioGlance';
 import { Services } from './Services';
 import { FeaturedWork } from './FeaturedWork';
 import { Work } from './Work';
@@ -51,6 +52,7 @@ export function HomePage({ content }: HomePageProps) {
           animate={heroReady}
         />
         <MetricStrip />
+        <StudioGlance onContactClick={openContactModal} />
         <Services />
         <FeaturedWork />
         <Work onContactClick={openContactModal} />

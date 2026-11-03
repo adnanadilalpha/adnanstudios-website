@@ -6,7 +6,9 @@ import { getSiteContent } from '@/lib/site-content'
 export const revalidate = 60
 
 export const metadata: Metadata = {
-  title: 'Product Design Studio & Landing Page Designer',
+  title: {
+    absolute: siteConfig.title,
+  },
   description: siteConfig.description,
   alternates: {
     canonical: siteUrl,

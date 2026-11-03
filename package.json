@@ -10,7 +10,8 @@
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
     "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
     "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
-    "seed:cms": "cross-env NODE_OPTIONS=--no-deprecation node --env-file=.env --import tsx scripts/seed-cms.ts"
+    "seed:cms": "cross-env NODE_OPTIONS=--no-deprecation node --env-file=.env --import tsx scripts/seed-cms.ts",
+    "capture:case-studies": "node scripts/capture-case-study-shots.mjs"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
@@ -92,6 +93,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/three": "^0.185.4",
     "autoprefixer": "^10.4.20",
+    "playwright": "^1.64.1",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.1",
     "tsx": "^4.22.4",

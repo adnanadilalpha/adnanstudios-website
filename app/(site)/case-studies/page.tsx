@@ -11,11 +11,11 @@ import { siteUrl } from '@/app/lib/site'
 export const metadata: Metadata = {
   title: 'Product Design Case Studies',
   description:
-    'Case studies from Adnan Studios: Zero Handoff product design and development for accessibility, EdTech, FinTech, and SaaS — Figma to Next.js, Flutter, and WordPress.',
+    'Case studies from Adnan Studios: DeafTawk, QuizWiz, MWS, Moodia, OneScreen, Pencils Before Pixels, DubDubai, and Hourcess — Zero Handoff from Figma to production.',
   openGraph: {
     title: 'Product Design Case Studies | Adnan Studios',
     description:
-      'Selected product design case studies: DeafTawk, QuizWiz, MWS, and Moodia. Designed and shipped end to end.',
+      'Selected product design case studies: DeafTawk, QuizWiz, MWS, Moodia, OneScreen, Pencils Before Pixels, DubDubai, and Hourcess.',
     url: `${siteUrl}/case-studies`,
     type: 'website',
   },

@@ -15,6 +15,7 @@ interface NavigationProps {
 
 const SECTIONS = [
   { id: 'hero', label: 'Intro' },
+  { id: 'about', label: 'Studio' },
   { id: 'services', label: 'Ships' },
   { id: 'projects', label: 'Work' },
   { id: 'work', label: 'Archive' },
@@ -23,9 +24,10 @@ const SECTIONS = [
 ];
 
 const navItems = [
+  { label: 'Studio', id: 'about' },
   { label: 'Services', id: 'services' },
   { label: 'Work', id: 'projects' },
-  { label: 'Packages', id: 'packages' },
+  { label: 'Pricing', id: 'packages' },
 ];
 
 export function Navigation({ onContactClick, variant = 'home' }: NavigationProps) {
@@ -233,7 +235,7 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
               onClick={onContactClick}
               className="hidden sm:flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#0a0a0a] text-xs font-medium hover:bg-brand hover:text-white transition-colors"
             >
-              Let&apos;s talk
+              Start a project
               <ArrowRight className="w-3 h-3" />
             </button>
 
@@ -377,7 +379,7 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
                 }}
                 className="flex items-center justify-center gap-2 w-full py-4 rounded-full bg-white text-[#0a0a0a] text-sm font-medium"
               >
-                Let&apos;s talk
+                Start a project
                 <ArrowUpRight className="w-4 h-4" />
               </button>
               <div className="flex items-center justify-center gap-2">

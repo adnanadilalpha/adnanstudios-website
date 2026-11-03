@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllInsights } from './lib/insights-cms'
-import { caseStudySlugs, siteUrl } from './lib/site'
+import { caseStudyIndex } from './lib/case-study-index'
+import { siteUrl } from './lib/site'
 
 export const revalidate = 3600
 
@@ -12,9 +13,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  const caseStudies = caseStudySlugs.map((slug) => ({
-    url: `${siteUrl}/case-studies/${slug}`,
-    lastModified: new Date(),
+  const caseStudies = caseStudyIndex.map((study) => ({
+    url: `${siteUrl}/case-studies/${study.slug}`,
+    lastModified: new Date(study.updatedAt),
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }))
@@ -22,13 +23,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     {
       url: siteUrl,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-03'),
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: `${siteUrl}/case-studies`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-03'),
       changeFrequency: 'weekly',
       priority: 0.9,
     },
@@ -42,13 +43,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...insightPosts,
     {
       url: `${siteUrl}/privacy`,
-      lastModified: new Date(),
+      lastModified: new Date('2025-01-01'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
       url: `${siteUrl}/terms`,
-      lastModified: new Date(),
+      lastModified: new Date('2025-01-01'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },

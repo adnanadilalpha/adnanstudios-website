@@ -6,9 +6,10 @@ export const deliveryStackOr = 'Next.js, Flutter, or WordPress'
 export const siteConfig = {
   name: 'Adnan Studios',
   owner: 'Adnan Adil',
-  title: 'Product Design Studio & Landing Page Designer | Adnan Studios',
+  title:
+    'Product Design & MVP Development Studio for Startups | Adnan Studios',
   description:
-    'Adnan Studios is the product design studio of Adnan Adil for landing pages, SaaS, and web apps. Design in Figma, ship in Next.js, Flutter, or WordPress — Zero Handoff from wireframe to production.',
+    'Adnan Studios is a product design and MVP development studio for startups. Design in Figma, ship in Next.js, Flutter, or WordPress — Zero Handoff from wireframe to production.',
   gaId: 'G-Q8QVJBXH5Z',
   calendlyUrl: 'https://calendly.com/adnanstudios',
   contactEmail: process.env.CONTACT_EMAIL || 'hello@adnanstudios.com',
@@ -26,9 +27,24 @@ export const siteConfig = {
   },
 } as const
 
+/** Plain-language facts for AI crawlers and the homepage glance block. */
+export const studioAtAGlance = [
+  'Adnan Studios is a product design and MVP development studio for startups, run by Adnan Adil.',
+  'Zero Handoff means the same person designs in Figma and ships production code in Next.js, Flutter, or WordPress.',
+  'More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.',
+  'DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.',
+  'QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.',
+  'Packages start at $5,000 for Starter (up to 10 screens) and $15,000 for Professional (up to 30 screens). Enterprise is custom-scoped.',
+  'Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.',
+] as const
+
 export const caseStudySlugs = [
   'deaftawk',
   'quizwiz',
   'stock',
   'moodia',
+  'onescreen',
+  'pencils-before-pixels',
+  'dubdubai',
+  'hourcess',
 ] as const

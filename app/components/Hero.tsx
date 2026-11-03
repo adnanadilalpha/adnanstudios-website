@@ -23,10 +23,12 @@ const clients = [
   'DeafTawk',
   'QuizWiz',
   'OneScreen',
+  'Pencils Before Pixels',
+  'DubDubai',
+  'Hourcess',
   'iCan Tutoring',
-  'Letaide',
-  'ScaleX',
   'MWS',
+  'Moodia',
 ];
 
 const hudTags = [

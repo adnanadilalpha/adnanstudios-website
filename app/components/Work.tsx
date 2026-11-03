@@ -14,6 +14,42 @@ interface WorkProps {
 
 const workData = [
   {
+    id: 'hourcess',
+    title: 'Hourcess',
+    category: 'iOS',
+    year: "'26",
+    image: '/hourcess/cover.webp',
+    caseStudy: '/case-studies/hourcess',
+    liveUrl: 'https://hourcess.vercel.app',
+  },
+  {
+    id: 'pencils-before-pixels',
+    title: 'Pencils Before Pixels',
+    category: 'Advocacy',
+    year: "'26",
+    image: '/pencils-before-pixels/cover.webp',
+    caseStudy: '/case-studies/pencils-before-pixels',
+    liveUrl: 'https://www.pencilsbeforepixels.org/',
+  },
+  {
+    id: 'dubdubai',
+    title: 'DubDubai',
+    category: 'Marketplace',
+    year: "'24",
+    image: '/dubdubai/cover.webp',
+    caseStudy: '/case-studies/dubdubai',
+    liveUrl: 'https://www.dubdubai.com',
+  },
+  {
+    id: 'onescreen',
+    title: 'OneScreen',
+    category: 'EdTech',
+    year: "'25",
+    image: '/onescreen/cover.webp',
+    caseStudy: '/case-studies/onescreen',
+    liveUrl: 'https://www.onescreensolutions.com/en/',
+  },
+  {
     id: 'ican',
     title: 'iCan',
     category: 'EdTech',
@@ -25,10 +61,9 @@ const workData = [
     id: 'moodia',
     title: 'Moodia',
     category: 'Health',
-    year: "'24",
+    year: "'25",
     image: '/images/moodia.webp',
     caseStudy: '/case-studies/moodia',
-    liveUrl: 'https://moodia.co.uk/',
   },
 ];
 
