@@ -4,9 +4,18 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { ArrowRight, X, Check } from 'lucide-react';
 
+export type ContactPrefill = Partial<{
+  name: string;
+  email: string;
+  projectType: string;
+  budget: string;
+  details: string;
+}>;
+
 interface ContactModalProps {
   isOpen: boolean;
   onClose: () => void;
+  prefill?: ContactPrefill | null;
 }
 
 const PROJECT_TYPES = [
@@ -18,10 +27,9 @@ const PROJECT_TYPES = [
 ];
 
 const BUDGETS = [
-  { value: '5-10k', label: '$5–10K' },
-  { value: '10-25k', label: '$10–25K' },
-  { value: '25-50k', label: '$25–50K' },
-  { value: '50k+', label: '$50K+' },
+  { value: '1k', label: '$1K' },
+  { value: '3k', label: '$3K' },
+  { value: 'custom', label: 'Custom' },
 ];
 
 const DETAILS_MAX = 2000;
@@ -82,7 +90,7 @@ function validateAll(data: FormData): Errors {
   return errors;
 }
 
-export function ContactModal({ isOpen, onClose }: ContactModalProps) {
+export function ContactModal({ isOpen, onClose, prefill = null }: ContactModalProps) {
   const [formData, setFormData] = useState<FormData>(EMPTY_FORM);
   const [errors, setErrors] = useState<Errors>({});
   const [touched, setTouched] = useState<Partial<Record<FieldName, boolean>>>({});
@@ -96,6 +104,32 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
   const abortRef = useRef<AbortController | null>(null);
   const statusRef = useRef(status);
   statusRef.current = status;
+
+  // Apply package / CTA prefills whenever the modal opens
+  useEffect(() => {
+    if (!isOpen) return;
+    setStatus('idle');
+    setErrorMessage('');
+    setHoneypot('');
+    setErrors({});
+    if (prefill) {
+      setFormData({
+        name: prefill.name ?? '',
+        email: prefill.email ?? '',
+        projectType: prefill.projectType ?? '',
+        budget: prefill.budget ?? '',
+        details: prefill.details ?? '',
+      });
+      setTouched({
+        projectType: Boolean(prefill.projectType),
+        budget: Boolean(prefill.budget),
+        details: Boolean(prefill.details),
+      });
+    } else {
+      setFormData(EMPTY_FORM);
+      setTouched({});
+    }
+  }, [isOpen, prefill]);
 
   // Body scroll lock + initial focus
   useEffect(() => {

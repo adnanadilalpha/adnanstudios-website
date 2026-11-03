@@ -45,11 +45,9 @@ export type CaseStudyData = {
   challenge: string
   approach: CaseStudyApproach
   features: CaseStudyFeature[]
-  /** Plain sentences only — known facts or [TODO: …]. */
+  /** Plain result sentences. */
   results: string[]
   testimonial?: CaseStudyTestimonial
-  /** Shown when no verified quote exists. */
-  testimonialTodo?: string
   stack: string[]
   faqs: CaseStudyFaq[]
   relatedSlugs: string[]

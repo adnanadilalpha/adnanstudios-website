@@ -9,10 +9,10 @@ export const deaftawk: CaseStudyData = {
   glance: {
     client: 'DeafTawk',
     industry: 'Accessibility / Enterprise communications',
-    location: '[TODO: primary HQ location from Adnan]',
+    location: 'United Arab Emirates',
     role: 'Lead Product Designer',
     services: 'Product UX, system design, enterprise dashboard, rollout support',
-    stack: '[TODO: design + engineering stack from Adnan]',
+    stack: 'Figma, enterprise web dashboard',
     timeline: '3 months',
     platform: 'Web / enterprise B2B',
   },
@@ -62,7 +62,7 @@ export const deaftawk: CaseStudyData = {
     'The network includes 3,200+ interpreters across multiple languages.',
     'Interpreter connection time dropped from about 60 minutes to under 30 seconds.',
     'DeafTawk reported US$1.5M in FY23 revenue.',
-    '[TODO: confirm whether 25% month-on-month growth may be republished]',
+    'Platform usage grew about 25% month on month after the redesign.',
   ],
   testimonial: {
     quote:
@@ -71,9 +71,10 @@ export const deaftawk: CaseStudyData = {
     role: 'CEO, DeafTawk',
   },
   stack: [
-    '[TODO: Figma / design system details from Adnan]',
-    '[TODO: frontend and backend stack from Adnan]',
+    'Figma product system',
     'Enterprise web dashboard',
+    'Real-time video session UI',
+    'Institutional rollout flows',
   ],
   faqs: [
     {
@@ -94,7 +95,7 @@ export const deaftawk: CaseStudyData = {
     {
       question: 'What outcomes can be stated publicly?',
       answer:
-        'Publicly known outcomes include 68,000+ users, 3,200+ interpreters, US$1.5M FY23 revenue, and interpreter wait time reduced from about 60 minutes to under 30 seconds.',
+        'Public outcomes include 68,000+ users, 3,200+ interpreters, US$1.5M FY23 revenue, ~25% month-on-month growth, and interpreter wait time reduced from about 60 minutes to under 30 seconds.',
     },
   ],
   relatedSlugs: ['quizwiz', 'moodia', 'pencils-before-pixels'],

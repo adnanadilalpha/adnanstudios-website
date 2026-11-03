@@ -5,41 +5,62 @@ import { ArrowRight } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { trackPackageClick } from '../lib/analytics';
+import type { ContactPrefill } from './ContactModal';
 
 gsap.registerPlugin(ScrollTrigger);
 
+export type PackageTierId = 'starter' | 'professional' | 'enterprise';
+
 interface PackagesProps {
-  onContactClick: () => void;
+  onContactClick: (prefill?: ContactPrefill) => void;
 }
 
-const tiers = [
+export const packageTiers = [
   {
-    id: 'starter',
+    id: 'starter' as const,
     name: 'Starter',
-    price: '$5K',
-    weeks: '4–6 wk',
+    price: '$1K',
+    weeks: '2–4 wk',
     scope: 35,
-    specs: ['10 screens', '2 revisions', 'Design + build'],
+    specs: ['Landing or MVP slice', 'Up to 6 screens', 'Design + build'],
     highlight: false,
+    prefill: {
+      budget: '1k',
+      projectType: 'web',
+      details:
+        "I'm interested in the Starter package ($1K) — landing page or small MVP slice, design + build, roughly 2–4 weeks.",
+    } satisfies ContactPrefill,
   },
   {
-    id: 'professional',
+    id: 'professional' as const,
     name: 'Pro',
-    price: '$15K',
-    weeks: '6–8 wk',
+    price: '$3K',
+    weeks: '4–6 wk',
     scope: 85,
-    specs: ['30 screens', 'User testing', '2 wk support'],
+    specs: ['Product MVP', 'Up to 15 screens', '2 wk support'],
     highlight: true,
     badge: 'Most shipped',
+    prefill: {
+      budget: '3k',
+      projectType: 'saas',
+      details:
+        "I'm interested in the Pro package ($3K) — product MVP, design + build, up to ~15 screens, roughly 4–6 weeks with post-launch support.",
+    } satisfies ContactPrefill,
   },
   {
-    id: 'enterprise',
-    name: 'Enterprise',
+    id: 'enterprise' as const,
+    name: 'Custom',
     price: 'Custom',
     weeks: 'Flexible',
     scope: 100,
     specs: ['Full product', 'Ongoing', 'Priority'],
     highlight: false,
+    prefill: {
+      budget: 'custom',
+      projectType: 'saas',
+      details:
+        "I'm interested in a custom engagement — full product scope, ongoing work, or something outside the $1K / $3K packages. Happy to share more on a call.",
+    } satisfies ContactPrefill,
   },
 ];
 
@@ -120,14 +141,13 @@ export function Packages({ onContactClick }: PackagesProps) {
         </div>
 
         <div className="grid md:grid-cols-3 border border-white/[0.08]">
-          {tiers.map((tier, i) => (
+          {packageTiers.map((tier, i) => (
             <div
               key={tier.id}
-              className={`tier-card tile-spotlight group relative overflow-hidden p-7 sm:p-9 flex flex-col min-h-[380px] border-white/[0.08] ${
+              className={`tier-card tile-spotlight group relative overflow-hidden p-7 sm:p-9 flex flex-col min-h-96 border-white/[0.08] ${
                 i > 0 ? 'max-md:border-t md:border-l' : ''
-              } ${tier.highlight ? 'bg-brand/[0.05]' : ''}`}
+              } ${tier.highlight ? 'bg-brand/5' : ''}`}
             >
-              {/* Highlight glow for the Pro tier */}
               {tier.highlight && (
                 <>
                   <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-brand to-transparent" />
@@ -136,7 +156,7 @@ export function Packages({ onContactClick }: PackagesProps) {
               )}
 
               <div className="flex items-center justify-between mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5">
                   <span className="w-1 h-1 rounded-full bg-brand" />
                   <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/50">
                     {tier.name}
@@ -188,7 +208,7 @@ export function Packages({ onContactClick }: PackagesProps) {
               <button
                 onClick={() => {
                   trackPackageClick(tier.name);
-                  onContactClick();
+                  onContactClick(tier.prefill);
                 }}
                 className={`inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm font-medium transition-colors ${
                   tier.highlight

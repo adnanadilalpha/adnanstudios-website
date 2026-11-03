@@ -51,7 +51,7 @@ export function professionalServiceSchema() {
     },
     sameAs: Object.values(siteConfig.social),
     areaServed: 'Worldwide',
-    priceRange: '$5000-$15000+',
+    priceRange: '$1000-$3000+',
     serviceType: [
       'Product Design',
       'MVP Development',
@@ -69,21 +69,21 @@ export function serviceSchemas() {
   const services = [
     {
       name: 'Starter',
-      price: '5000',
+      price: '1000',
       description:
-        'Zero Handoff MVP package. Figma design and production build for up to 10 screens. Next.js, Flutter, or WordPress — one person from wireframe to shipped product.',
+        'Zero Handoff starter package. Figma design and production build for a landing page or small MVP slice (up to about 6 screens). Next.js, Flutter, or WordPress — one person from wireframe to shipped product.',
     },
     {
-      name: 'Professional',
-      price: '15000',
+      name: 'Pro',
+      price: '3000',
       description:
-        'Zero Handoff scale package. Full Figma to production workflow for up to 30 screens with user testing and post-launch support.',
+        'Zero Handoff product MVP package. Full Figma to production workflow for up to about 15 screens with post-launch support.',
     },
     {
-      name: 'Enterprise',
+      name: 'Custom',
       price: null as string | null,
       description:
-        'Custom Zero Handoff engagement. Unlimited screens, design system, accessibility audit, and ongoing maintenance. Pricing scoped per project.',
+        'Custom Zero Handoff engagement. Full product scope, design system, ongoing maintenance, and priority support. Pricing scoped per project.',
     },
   ]
 

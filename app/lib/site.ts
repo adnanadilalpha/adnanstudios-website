@@ -34,7 +34,7 @@ export const studioAtAGlance = [
   'More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.',
   'DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.',
   'QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.',
-  'Packages start at $5,000 for Starter (up to 10 screens) and $15,000 for Professional (up to 30 screens). Enterprise is custom-scoped.',
+  'Packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.',
   'Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.',
 ] as const
 

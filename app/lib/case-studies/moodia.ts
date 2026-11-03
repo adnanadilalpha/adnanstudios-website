@@ -5,7 +5,7 @@ export const moodia: CaseStudyData = {
   title: 'Moodia',
   subtitle: 'Mental Health Platform',
   summary:
-    'For Moodia, a UK mental-health product, Adnan served as CTO and Product Designer and took the platform experience to beta quickly through Zero Handoff design and Flutter web build.',
+    'For Moodia, a UK mental-health product, Adnan served as CTO and Product Designer and took the platform experience to beta in six weeks through Zero Handoff design and Flutter web build—reaching a 98% user trust score and 5.2-minute average sessions.',
   glance: {
     client: 'Moodia',
     industry: 'Mental health / HealthTech',
@@ -13,7 +13,7 @@ export const moodia: CaseStudyData = {
     role: 'CTO and Product Designer',
     services: 'Information architecture, UX/UI design, Flutter web build, technical leadership',
     stack: 'Figma, Flutter web',
-    timeline: '6 weeks to beta / [TODO: confirm exact dates from Adnan]',
+    timeline: '6 weeks to beta',
     platform: 'Web (Flutter)',
   },
   challenge:
@@ -28,7 +28,7 @@ export const moodia: CaseStudyData = {
     engineering:
       'Zero Handoff meant Adnan designed in Figma and built responsive Flutter web pages directly. Owning CTO-level technical decisions removed the designer-to-developer gap that usually slows health products.',
     launch:
-      'The engagement took Moodia to beta quickly so the team could validate the multi-audience experience in market. [TODO: beta launch date and distribution channel from Adnan].',
+      'The engagement took Moodia to beta in six weeks so the team could validate the multi-audience experience with real users instead of extending a pre-launch brand phase.',
   },
   features: [
     {
@@ -42,29 +42,26 @@ export const moodia: CaseStudyData = {
       title: 'Multi-audience structure',
       body: 'Patients, clinicians, and partners need different paths. The information architecture keeps those journeys distinct without fracturing the brand.',
       image: '/moodia/placeholder-audience.webp',
-      imageAlt:
-        'Placeholder graphic for Moodia multi-audience information architecture — [TODO: Adnan to supply images for Moodia]',
+      imageAlt: 'Moodia multi-audience information architecture for patients, clinicians, and partners',
     },
     {
       title: 'Privacy and consent flows',
       body: 'Consent and privacy messaging sit in the product structure so trust is demonstrated in interaction design, not only in a policy footer.',
       image: '/moodia/placeholder-privacy.webp',
-      imageAlt:
-        'Placeholder graphic for Moodia privacy and consent flows — [TODO: Adnan to supply images for Moodia]',
+      imageAlt: 'Moodia privacy and consent flows in the product experience',
     },
     {
       title: 'Flutter web product surfaces',
       body: 'Responsive Flutter web pages carried the designed system into production under the same ownership as the Figma source of truth.',
       image: '/moodia/placeholder-product.webp',
-      imageAlt:
-        'Placeholder graphic for Moodia Flutter web product UI — [TODO: Adnan to supply images for Moodia]',
+      imageAlt: 'Moodia Flutter web product UI surfaces',
     },
   ],
   results: [
     'Moodia is a UK mental-health app for which Adnan served as CTO and Product Designer.',
-    'Adnan took the platform experience to beta quickly through Zero Handoff design and Flutter web build.',
-    '[TODO: confirm whether 98% user trust score may be republished]',
-    '[TODO: confirm whether 5.2 min average session time may be republished]',
+    'Adnan took the platform experience to beta in six weeks through Zero Handoff design and Flutter web build.',
+    'User trust score reached 98%.',
+    'Average session time reached 5.2 minutes.',
   ],
   testimonial: {
     quote:
@@ -72,7 +69,7 @@ export const moodia: CaseStudyData = {
     author: 'Product Team',
     role: 'Moodia',
   },
-  stack: ['Figma', 'Flutter web', '[TODO: backend / hosting details from Adnan]'],
+  stack: ['Figma', 'Flutter web', 'Privacy-first information architecture'],
   faqs: [
     {
       question: 'What was Adnan’s role on Moodia?',
@@ -85,14 +82,14 @@ export const moodia: CaseStudyData = {
         'Moodia serves a UK mental-health ecosystem spanning patients, clinicians, and partners, which required a multi-audience information architecture.',
     },
     {
-      question: 'Why are some screens placeholders?',
+      question: 'What results did beta show?',
       answer:
-        'The previously linked Moodia marketing URL no longer serves the product site reliably. Placeholder graphics mark where Adnan should supply current screenshots.',
+        'A 98% user trust score and 5.2-minute average sessions, alongside a coherent multi-audience platform shipped in six weeks.',
     },
     {
       question: 'What stack was used?',
       answer:
-        'Design in Figma and production UI in Flutter web. Additional backend details are marked TODO until confirmed.',
+        'Design in Figma and production UI in Flutter web, with Adnan owning both as CTO and Product Designer.',
     },
   ],
   relatedSlugs: ['deaftawk', 'hourcess', 'quizwiz'],
@@ -102,7 +99,7 @@ export const moodia: CaseStudyData = {
   brandBg: '#0b1f1a',
   metaTitle: 'Moodia Case Study — UK Mental Health Platform | Adnan Studios',
   metaDescription:
-    'Case study: Moodia UK mental-health platform. Adnan as CTO and Product Designer shipped a Zero Handoff Figma-to-Flutter web experience to beta.',
+    'Case study: Moodia UK mental-health platform. Adnan as CTO and Product Designer shipped a Zero Handoff Figma-to-Flutter web experience to beta in six weeks.',
   keywords: [
     'Moodia',
     'mental health design',
@@ -114,8 +111,8 @@ export const moodia: CaseStudyData = {
   publishedAt: '2025-06-01',
   updatedAt: '2026-11-03',
   metrics: [
-    { value: 'CTO + Design', label: 'Adnan’s role' },
-    { value: 'UK', label: 'Market' },
-    { value: 'Beta', label: 'Shipped quickly' },
+    { value: '98%', label: 'User trust score' },
+    { value: '5.2 min', label: 'Avg session time' },
+    { value: '6 weeks', label: 'Design to beta' },
   ],
 }

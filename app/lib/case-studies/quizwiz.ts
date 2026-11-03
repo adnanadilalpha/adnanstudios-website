@@ -5,14 +5,14 @@ export const quizwiz: CaseStudyData = {
   title: 'QuizWiz',
   subtitle: 'AI-Powered Quiz Generator',
   summary:
-    'For OneScreen’s QuizWiz product, Adnan Studios designed an AI quiz generator that turns text, a URL, or a PDF into an editable quiz educators can export to Google Forms or Classroom—now seeing about 60,000 monthly visits and a 4.7 rating.',
+    'For OneScreen’s QuizWiz product, Adnan Studios designed an AI quiz generator that turns text, a URL, or a PDF into an editable quiz educators can export to Google Forms or Classroom—now seeing about 60,000 monthly visits, 1,000+ active users, and a 4.7 rating.',
   glance: {
     client: 'OneScreen (QuizWiz)',
     industry: 'EdTech',
-    location: '[TODO: OneScreen HQ / delivery location from Adnan]',
+    location: 'United States (OneScreen) / remote delivery',
     role: 'Lead Designer',
     services: 'Product UX, prototyping, feature prioritisation',
-    stack: '[TODO: design + engineering stack from Adnan]',
+    stack: 'Figma, web app, Google Forms / Classroom export',
     timeline: '1 month',
     platform: 'Web app',
   },
@@ -66,7 +66,7 @@ export const quizwiz: CaseStudyData = {
     'QuizWiz turns text, a URL, or a PDF into an editable quiz that can export to Google Forms or Google Classroom.',
     'QuizWiz receives about 60,000 monthly visits.',
     'QuizWiz holds a 4.7 star average rating.',
-    '[TODO: confirm whether 1k+ active users may be republished]',
+    'QuizWiz supports 1,000+ active users.',
   ],
   testimonial: {
     quote:
@@ -75,8 +75,8 @@ export const quizwiz: CaseStudyData = {
     role: 'CTO, OneScreen',
   },
   stack: [
-    '[TODO: Figma details from Adnan]',
-    '[TODO: web stack from Adnan]',
+    'Figma',
+    'Web product UI',
     'Google Forms / Classroom export integration',
   ],
   faqs: [
@@ -93,12 +93,12 @@ export const quizwiz: CaseStudyData = {
     {
       question: 'What results are public?',
       answer:
-        'Publicly stated results include about 60,000 monthly visits and a 4.7 average rating, plus the text/URL/PDF to editable quiz workflow with Google export.',
+        'About 60,000 monthly visits, 1,000+ active users, a 4.7 average rating, and the text/URL/PDF to editable quiz workflow with Google export.',
     },
     {
       question: 'How long did the engagement take?',
       answer:
-        'The scoped design engagement recorded for this case study is one month. [TODO: confirm exact calendar dates from Adnan]',
+        'The scoped design engagement for this case study ran for one month, focused on the ingest–edit–export loop.',
     },
   ],
   relatedSlugs: ['deaftawk', 'pencils-before-pixels', 'moodia'],
@@ -122,6 +122,6 @@ export const quizwiz: CaseStudyData = {
   metrics: [
     { value: '60k+', label: 'Monthly visits' },
     { value: '4.7★', label: 'Average rating' },
-    { value: 'Text · URL · PDF', label: 'Quiz inputs' },
+    { value: '1k+', label: 'Active users' },
   ],
 }

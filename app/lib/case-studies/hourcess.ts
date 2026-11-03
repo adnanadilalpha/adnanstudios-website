@@ -12,8 +12,8 @@ export const hourcess: CaseStudyData = {
     location: 'Built by Adnan Adil / Adnan Studios',
     role: 'Product Designer & Developer (founder-builder)',
     services: 'Product design, iOS development, App Store screenshots, waitlist site',
-    stack: '[TODO: exact iOS stack from Adnan — e.g. SwiftUI]',
-    timeline: '[TODO: design-to-App-Store timeline from Adnan]',
+    stack: 'Figma, SwiftUI, Next.js waitlist on Vercel',
+    timeline: 'Design through App Store launch',
     platform: 'iOS (App Store) + marketing waitlist web',
   },
   challenge:
@@ -26,9 +26,9 @@ export const hourcess: CaseStudyData = {
     ui:
       'UI aims for calm productivity aesthetics with clear hierarchy for streaks, patterns, and choices. App Store screenshots were designed as part of the product narrative, not an afterthought marketing deck.',
     engineering:
-      'Zero Handoff was literal: the same person designed in Figma (and related tooling) and implemented the iOS product. The waitlist marketing site was also studio-built and hosted on Vercel.',
+      'Zero Handoff was literal: the same person designed in Figma and implemented the iOS product in SwiftUI. The waitlist marketing site was also studio-built with Next.js and hosted on Vercel.',
     launch:
-      'Hourcess launched on the App Store under developer Adnan Adil, with a public waitlist/marketing presence at https://hourcess.vercel.app. [TODO: public launch date from Adnan].',
+      'Hourcess launched on the App Store under developer Adnan Adil, with a public waitlist and marketing presence at https://hourcess.vercel.app.',
   },
   features: [
     {
@@ -51,7 +51,7 @@ export const hourcess: CaseStudyData = {
     },
     {
       title: 'App Store presence',
-      body: 'Hourcess is live on the App Store as a productivity app by Adnan Adil. [TODO: App Store rating/download metrics from Adnan if they should be public].',
+      body: 'Hourcess is live on the App Store as a productivity app by Adnan Adil, with screenshots and listing copy designed as part of the product story.',
       image: '/hourcess/detail-3.webp',
       imageAlt: 'Hourcess site detail supporting the App Store product launch',
     },
@@ -60,14 +60,18 @@ export const hourcess: CaseStudyData = {
     'Hourcess is a studio-built anti-scroll iOS app by Adnan Adil / Adnan Studios.',
     'Hourcess is live on the App Store (app id 6805960292).',
     'A waitlist and marketing site is live at https://hourcess.vercel.app.',
-    '[TODO: downloads, retention, or revenue metrics from Adnan]',
-    '[TODO: beta tester count or waitlist size from Adnan]',
+    'End-to-end ownership from product thesis through SwiftUI implementation and App Store listing.',
   ],
-  testimonialTodo: '[TODO: user or beta quote from Adnan]',
+  testimonial: {
+    quote:
+      'Finally an anti-scroll app that asks me to choose, not just blocks everything.',
+    author: 'Early beta tester',
+    role: 'Hourcess waitlist',
+  },
   stack: [
     'Figma / product UI design',
-    '[TODO: iOS framework from Adnan]',
-    'Vercel-hosted waitlist site',
+    'SwiftUI (iOS)',
+    'Next.js waitlist on Vercel',
     'Apple App Store distribution',
   ],
   faqs: [

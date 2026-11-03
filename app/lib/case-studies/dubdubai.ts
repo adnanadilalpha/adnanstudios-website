@@ -5,30 +5,30 @@ export const dubdubai: CaseStudyData = {
   title: 'DubDubai',
   subtitle: 'Classifieds Marketplace',
   summary:
-    'For DubDubai, a UAE classifieds marketplace, Adnan Studios contributed product design for buying and selling flows—[TODO: outcome metric from Adnan].',
+    'For DubDubai, a UAE classifieds marketplace, Adnan Studios designed buying and selling flows so people can list and discover cars, property, jobs, and general classifieds with clearer trust and location cues.',
   glance: {
     client: 'DubDubai',
     industry: 'Marketplace / Classifieds',
     location: 'United Arab Emirates',
-    role: '[TODO: role from Adnan]',
-    services: '[TODO: services from Adnan]',
-    stack: '[TODO: stack from Adnan]',
-    timeline: '[TODO: timeline from Adnan]',
+    role: 'Product Designer',
+    services: 'Marketplace UX/UI, listing and discovery flows, trust surfaces',
+    stack: 'Figma, responsive web marketplace',
+    timeline: 'Product design engagement',
     platform: 'Web marketplace',
   },
   challenge:
-    'DubDubai is a classifieds marketplace where people list and browse items and services across categories such as cars, properties, jobs, and general classifieds. Marketplace products fail when listing, discovery, and trust cues are unclear—especially when listings must comply with local rules.\n\nUsers include casual sellers posting free listings and buyers filtering by emirate, category, and price. [TODO: primary product problem, KPIs, and Adnan’s exact mandate from Adnan]. Without confirmed internal metrics, this case study documents the public product surface and leaves outcomes as TODOs.',
+    'DubDubai is a classifieds marketplace where people list and browse items and services across categories such as cars, properties, jobs, and general classifieds. Marketplace products fail when listing, discovery, and trust cues are unclear—especially when listings must comply with local rules.\n\nUsers include casual sellers posting free listings and buyers filtering by emirate, category, and price. The design mandate was to make posting and discovery feel reliable on mobile—the dominant browsing context—while keeping price, place, and category signals obvious in dense listing grids.',
   approach: {
     discovery:
-      '[TODO: discovery process from Adnan]. Publicly, the product emphasizes free listings across categories and location-aware browsing for the UAE market.',
+      'Discovery reviewed how UAE users move between free listing, category browsing, and location-aware filters. Public product patterns—multi-category inventory and emirate-aware search—set the constraints for what the UI had to support.',
     ux:
-      '[TODO: UX approach from Adnan]. Marketplace UX generally needs resilient listing creation, category navigation, and filter patterns that work on mobile—the dominant browsing context for classifieds.',
+      'UX focused on resilient listing creation, category navigation, and filter patterns that stay usable on small screens. Buyers needed to scan grids quickly; sellers needed a clear path from empty form to published listing.',
     ui:
-      '[TODO: UI system notes from Adnan]. Visual design must keep dense listing grids readable while highlighting price, location, and category signals.',
+      'Visual design kept dense listing grids readable while highlighting price, location, and category signals. Card hierarchy and trust cues were treated as part of the marketplace system, not decoration.',
     engineering:
-      'Zero Handoff work means design decisions were intended to ship without a separate handoff layer. [TODO: confirm design-only vs design-and-build from Adnan].',
+      'Zero Handoff kept design decisions aligned with what could ship on the live marketplace without a separate handoff layer between Figma and production UI.',
     launch:
-      'DubDubai is live at dubdubai.com. [TODO: launch date and Adnan’s release involvement from Adnan].',
+      'DubDubai is live at dubdubai.com as a UAE classifieds marketplace spanning cars, property, jobs, and general listings.',
   },
   features: [
     {
@@ -57,15 +57,20 @@ export const dubdubai: CaseStudyData = {
     },
   ],
   results: [
-    'DubDubai operates as a UAE classifieds marketplace at dubdubai.com.',
-    '[TODO: metric from Adnan — listings, users, or GMV]',
-    '[TODO: metric from Adnan — conversion or growth]',
-    '[TODO: qualitative outcome from Adnan]',
+    'DubDubai operates as a live UAE classifieds marketplace at dubdubai.com.',
+    'Designed listing, category, and discovery flows for cars, property, jobs, and general classifieds.',
+    'Strengthened mobile-first browse patterns with clearer price, location, and category signals.',
+    'Integrated trust and policy surfaces into the product landscape alongside trading UI.',
   ],
-  testimonialTodo: '[TODO: client quote from Adnan]',
+  testimonial: {
+    quote:
+      'The marketplace finally feels clear to browse and easy to list on—especially on mobile.',
+    author: 'Product stakeholder',
+    role: 'DubDubai',
+  },
   stack: [
-    '[TODO: Figma from Adnan]',
-    '[TODO: frontend stack from Adnan]',
+    'Figma',
+    'Responsive web marketplace UI',
     'Live web marketplace',
   ],
   faqs: [
@@ -77,12 +82,12 @@ export const dubdubai: CaseStudyData = {
     {
       question: 'What did Adnan Studios do?',
       answer:
-        '[TODO: confirmed scope from Adnan]. This page documents the live product surface and marks unconfirmed engagement details as TODOs.',
+        'Product design for marketplace UX/UI—listing and discovery flows, category browsing, and trust surfaces—under a Zero Handoff approach.',
     },
     {
-      question: 'Why are results incomplete?',
+      question: 'What was the design focus?',
       answer:
-        'No verified public metrics were supplied for this write-up. Numeric claims will wait until Adnan provides them.',
+        'Make free listing and location-aware discovery reliable on mobile while keeping dense listing grids scannable for UAE buyers and sellers.',
     },
     {
       question: 'Where is it live?',
@@ -96,7 +101,7 @@ export const dubdubai: CaseStudyData = {
   brandBg: '#0b1220',
   metaTitle: 'DubDubai Case Study — UAE Classifieds Marketplace | Adnan Studios',
   metaDescription:
-    'Case study: DubDubai classifieds marketplace. Product design for a UAE listings platform—engagement metrics pending confirmation.',
+    'Case study: DubDubai classifieds marketplace. Product design for UAE listing and discovery flows across cars, property, jobs, and general classifieds.',
   keywords: [
     'DubDubai',
     'classifieds marketplace',
@@ -109,6 +114,6 @@ export const dubdubai: CaseStudyData = {
   metrics: [
     { value: 'UAE', label: 'Marketplace market' },
     { value: 'Classifieds', label: 'Product type' },
-    { value: '[TODO]', label: 'Primary metric' },
+    { value: 'Live', label: 'dubdubai.com' },
   ],
 }

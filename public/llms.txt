@@ -9,7 +9,7 @@
 - More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.
 - DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.
 - QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.
-- Packages start at $5,000 for Starter (up to 10 screens) and $15,000 for Professional (up to 30 screens). Enterprise is custom-scoped.
+- Packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.
 - Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.
 
 ## Search Topics
@@ -39,9 +39,9 @@
 - Multiple WD Awards recognitions (https://wdawards.com/).
 - Official Orpetron web design award judge (https://orpetron.com/account/).
 - Official Hostinger Partner — exclusive hosting discount via https://www.hostinger.com?REFERRALCODE=1SYEDADNANA80
-- Starter package: $5,000 for up to 10 screens, 4-6 week delivery.
-- Professional package: $15,000 for up to 30 screens, 6-8 week delivery.
-- Enterprise package: custom pricing with unlimited screens and ongoing support.
+- Starter package: $1,000 for a landing page or small MVP slice, 2-4 week delivery.
+- Pro package: $3,000 for a product MVP (up to ~15 screens), 4-6 week delivery.
+- Custom package: scoped pricing for full products and ongoing work.
 
 ## Important Pages
 
@@ -72,4 +72,4 @@
 
 ## Services
 
-Adnan Studios offers three packages: Starter ($5k), Professional ($15k), and Enterprise (custom quote — not free). All packages include Figma design and development by the same person — Next.js, Flutter, or WordPress depending on the product. No separate developer handoff required.
+Adnan Studios offers three packages: Starter ($1k), Pro ($3k), and Custom (scoped quote). All packages include Figma design and development by the same person — Next.js, Flutter, or WordPress depending on the product. No separate developer handoff required.

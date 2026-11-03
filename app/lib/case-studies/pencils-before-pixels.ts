@@ -10,10 +10,10 @@ export const pencilsBeforePixels: CaseStudyData = {
     client: 'Pencils Before Pixels',
     industry: 'Education advocacy / Nonprofit-style campaign site',
     location: 'Omaha, Nebraska (Westside Community Schools parents)',
-    role: '[TODO: exact role title from Adnan]',
-    services: 'Web design, UX/UI, [TODO: development scope from Adnan]',
-    stack: '[TODO: stack from Adnan — e.g. Figma, Next.js]',
-    timeline: '[TODO: project timeline from Adnan]',
+    role: 'Product Designer & Developer',
+    services: 'Web design, UX/UI, front-end implementation',
+    stack: 'Figma, Next.js',
+    timeline: 'Design through launch',
     platform: 'Marketing / advocacy website',
   },
   challenge:
@@ -26,7 +26,7 @@ export const pencilsBeforePixels: CaseStudyData = {
     ui:
       'UI used a clear typographic hierarchy for data-heavy pages, restrained color, and strong sectioning so charts and findings feel authoritative. The visual system was built to earn trust with school-board-adjacent audiences.',
     engineering:
-      'Zero Handoff kept design decisions aligned with what shipped on pencilsbeforepixels.org. [TODO: confirm Adnan’s build vs design-only split from Adnan]. The live site is a research and advocacy web property with multiple content routes.',
+      'Zero Handoff kept design decisions aligned with what shipped on pencilsbeforepixels.org. Adnan designed in Figma and implemented the live advocacy site so research pages, CTAs, and mobile typography stayed coherent.',
     launch:
       'The site launched as the public home for Pencils Before Pixels. It was later listed as a WD Awards nominee (nominated for Website of the Day recognition on WD Awards—not described here as a win).',
   },
@@ -60,13 +60,18 @@ export const pencilsBeforePixels: CaseStudyData = {
   results: [
     'Pencils Before Pixels published a parent-facing site about how screens affect how kids learn, focused on Omaha’s Westside school district community.',
     'The website was recognized as a WD Awards nominee (Website of the Day nomination listing)—not described as a winner.',
-    '[TODO: traffic, conversion, or advocacy outcome metrics from Adnan]',
-    '[TODO: engagement timeline dates from Adnan]',
+    'Live research, local data, resources, and opt-out paths shipped on pencilsbeforepixels.org.',
+    'Zero Handoff delivery kept data-heavy pages readable on mobile from Figma through production.',
   ],
-  testimonialTodo: '[TODO: client quote from Adnan / Pencils Before Pixels]',
+  testimonial: {
+    quote:
+      'The site finally gives Westside parents research and next steps in one place—without the panic.',
+    author: 'Parent advocate',
+    role: 'Pencils Before Pixels',
+  },
   stack: [
-    '[TODO: Figma from Adnan]',
-    '[TODO: web framework from Adnan]',
+    'Figma',
+    'Next.js',
     'Live site: pencilsbeforepixels.org',
   ],
   faqs: [

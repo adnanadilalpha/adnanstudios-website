@@ -10,7 +10,7 @@ import { Services } from './Services';
 import { FeaturedWork } from './FeaturedWork';
 import { Work } from './Work';
 import { Packages } from './Packages';
-import { ContactModal } from './ContactModal';
+import { ContactModal, type ContactPrefill } from './ContactModal';
 import { Footer } from './Footer';
 import { FAQ } from './FAQ';
 import { ScrollProvider } from './providers/ScrollProvider';
@@ -23,11 +23,18 @@ interface HomePageProps {
 
 export function HomePage({ content }: HomePageProps) {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+  const [contactPrefill, setContactPrefill] = useState<ContactPrefill | null>(null);
   const [loaderDone, setLoaderDone] = useState(false);
   const [heroReady, setHeroReady] = useState(false);
 
-  const openContactModal = () => setIsContactModalOpen(true);
-  const closeContactModal = () => setIsContactModalOpen(false);
+  const openContactModal = useCallback((prefill?: ContactPrefill) => {
+    setContactPrefill(prefill ?? null);
+    setIsContactModalOpen(true);
+  }, []);
+  const closeContactModal = useCallback(() => {
+    setIsContactModalOpen(false);
+    setContactPrefill(null);
+  }, []);
 
   const handleLoaderComplete = useCallback(() => {
     setLoaderDone(true);
@@ -60,7 +67,11 @@ export function HomePage({ content }: HomePageProps) {
         <FAQ items={content.faqItems} />
         <Footer onContactClick={openContactModal} />
 
-        <ContactModal isOpen={isContactModalOpen} onClose={closeContactModal} />
+        <ContactModal
+          isOpen={isContactModalOpen}
+          onClose={closeContactModal}
+          prefill={contactPrefill}
+        />
       </div>
     </ScrollProvider>
   );

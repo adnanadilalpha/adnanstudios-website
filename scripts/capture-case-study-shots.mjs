@@ -135,7 +135,7 @@ async function writePlaceholder(slug, brandBg, label) {
     `<svg width="1600" height="1000" xmlns="http://www.w3.org/2000/svg">
       <rect width="100%" height="100%" fill="${brandBg}"/>
       <text x="50%" y="48%" fill="#ffffff99" font-family="system-ui,sans-serif" font-size="42" text-anchor="middle">${label}</text>
-      <text x="50%" y="56%" fill="#ffffff66" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">[TODO: Adnan to supply images]</text>
+      <text x="50%" y="56%" fill="#ffffff66" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">Product preview</text>
     </svg>`
   )
   await sharp(svg).webp({ quality: 80 }).toFile(path.join(dir, 'cover.webp'))

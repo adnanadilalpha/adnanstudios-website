@@ -113,7 +113,7 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps) {
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 )}
-                {data.appStoreUrl && !data.appStoreUrl.startsWith('[TODO') && (
+                {data.appStoreUrl && (
                   <a
                     href={data.appStoreUrl}
                     target="_blank"
@@ -128,13 +128,13 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps) {
             </div>
 
             <div className="space-y-10">
-              <div className="border border-[#e5e5e5] rounded-[10px] overflow-hidden shadow-[0px_25px_50px_-12px_rgba(0,0,0,0.25)]">
+              <div className="border border-[#e5e5e5] rounded-[10px] overflow-hidden shadow-[0px_25px_50px_-12px_rgba(0,0,0,0.25)] bg-[#f4f4f5]">
                 <Image
                   src={data.coverImage}
                   alt={data.coverImageAlt}
                   width={1600}
-                  height={1000}
-                  className="w-full h-auto"
+                  height={922}
+                  className="w-full h-auto object-contain object-top"
                   priority
                 />
               </div>
@@ -276,10 +276,10 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps) {
       </section>
 
       {/* Quote */}
-      <section className="border-b border-[#e5e5e5] px-4 sm:px-6 lg:px-12 py-16 sm:py-24 bg-[#fafafa]">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-medium mb-8">Client voice</h2>
-          {data.testimonial ? (
+      {data.testimonial && (
+        <section className="border-b border-[#e5e5e5] px-4 sm:px-6 lg:px-12 py-16 sm:py-24 bg-[#fafafa]">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl sm:text-4xl font-medium mb-8">Client voice</h2>
             <blockquote className="border-l-4 border-[#34A983] pl-6 py-2">
               <p className="text-xl text-[#404040] italic mb-4 leading-relaxed">
                 &ldquo;{data.testimonial.quote}&rdquo;
@@ -288,13 +288,9 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps) {
                 {data.testimonial.author}, {data.testimonial.role}
               </footer>
             </blockquote>
-          ) : (
-            <p className="text-lg text-[#737373] border border-dashed border-[#d4d4d4] rounded-[10px] px-5 py-4">
-              {data.testimonialTodo ?? '[TODO: client quote from Adnan]'}
-            </p>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      )}
 
       {/* Stack */}
       <section className="border-b border-[#e5e5e5] px-4 sm:px-6 lg:px-12 py-16 sm:py-20">
