@@ -27,6 +27,7 @@ const targets = [
     slug: 'dubdubai',
     url: 'https://www.dubdubai.com',
     brandBg: '#0b1220',
+    waitForText: 'Property for Sale|AED',
   },
   {
     slug: 'onescreen',
@@ -41,15 +42,38 @@ const targets = [
   },
 ]
 
-async function captureViewport(page, url, width, height) {
+async function captureViewport(page, url, width, height, { waitForText } = {}) {
   await page.setViewportSize({ width, height })
-  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 })
-  await page.waitForTimeout(2500)
+  await page.goto(url, { waitUntil: 'networkidle', timeout: 120000 })
+  if (waitForText) {
+    try {
+      await page.waitForFunction(
+        (needle) => {
+          const text = document.body?.innerText || ''
+          const imgs = [...document.querySelectorAll('img')].filter(
+            (img) => img.naturalWidth > 60 && img.complete
+          )
+          return imgs.length >= 3 && new RegExp(needle, 'i').test(text)
+        },
+        waitForText,
+        { timeout: 45000 }
+      )
+    } catch {
+      console.log(`  waitForText "${waitForText}" timed out for ${url}`)
+    }
+  }
+  await page.waitForTimeout(2000)
   try {
-    await page.evaluate(() => window.scrollTo(0, 0))
+    await page.evaluate(async () => {
+      for (const y of [400, 900, 0]) {
+        window.scrollTo(0, y)
+        await new Promise((r) => setTimeout(r, 400))
+      }
+    })
   } catch {
     /* ignore */
   }
+  await page.waitForTimeout(1000)
   const hero = await page.screenshot({ type: 'png', fullPage: false })
   const full = await page.screenshot({ type: 'png', fullPage: true })
   return { hero, full }
@@ -136,8 +160,9 @@ async function processTarget(browser, target) {
   console.log(`Capturing ${target.slug} → ${target.url}`)
 
   try {
-    const desktop = await captureViewport(page, target.url, 1440, 900)
-    const mobile = await captureViewport(page, target.url, 390, 844)
+    const opts = { waitForText: target.waitForText }
+    const desktop = await captureViewport(page, target.url, 1440, 900, opts)
+    const mobile = await captureViewport(page, target.url, 390, 844, opts)
 
     await composeCover(
       desktop.hero,
