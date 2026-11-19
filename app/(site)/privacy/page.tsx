@@ -96,8 +96,20 @@ export default function PrivacyPolicy() {
 
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Cookies and Tracking Technologies</h2>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-700 leading-relaxed mb-4">
                 We may use cookies and similar tracking technologies to track activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                We use Google Analytics and Microsoft Clarity to understand how visitors use the site. Clarity records aggregated session replays and heatmaps (clicks, scrolls, and navigation). We do not use Clarity for advertising cookies. Clarity&apos;s privacy policy is available at{' '}
+                <a
+                  href="https://clarity.microsoft.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-900 underline underline-offset-2"
+                >
+                  clarity.microsoft.com/privacy
+                </a>
+                .
               </p>
             </section>
 

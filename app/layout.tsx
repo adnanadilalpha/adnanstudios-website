@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { fontBody, fontDisplay, fontMono } from './fonts'
 import { GoogleAnalytics } from './components/GoogleAnalytics'
+import { MicrosoftClarity } from './components/MicrosoftClarity'
 import {
   personSchema,
   professionalServiceSchema,
@@ -137,6 +138,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         {children}
         <GoogleAnalytics />
+        <MicrosoftClarity />
         <Analytics />
         <SpeedInsights />
       </body>

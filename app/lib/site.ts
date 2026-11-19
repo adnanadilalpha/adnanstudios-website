@@ -11,6 +11,8 @@ export const siteConfig = {
   description:
     'Adnan Studios is a product design and MVP development studio for startups. Design in Figma, ship in Next.js, Flutter, or WordPress — Zero Handoff from wireframe to production.',
   gaId: 'G-Q8QVJBXH5Z',
+  /** Microsoft Clarity project ID (Settings → Overview). Empty disables Clarity. */
+  clarityId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || '',
   calendlyUrl: 'https://calendly.com/adnanstudios',
   contactEmail: process.env.CONTACT_EMAIL || 'hello@adnanstudios.com',
   adminEmail: process.env.CONTACT_ADMIN_EMAIL || 'hello@adnanstudios.com',

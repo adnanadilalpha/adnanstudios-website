@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from 'motion/react';
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { ArrowRight, X, Check } from 'lucide-react';
+import { trackContactSubmit } from '../lib/analytics';
 
 export type ContactPrefill = Partial<{
   name: string;
@@ -236,6 +237,10 @@ export function ContactModal({ isOpen, onClose, prefill = null }: ContactModalPr
         throw new Error(data.error || 'The message could not be sent. Try again.');
       }
 
+      trackContactSubmit({
+        projectType: formData.projectType,
+        budget: formData.budget,
+      });
       setStatus('success');
       setFormData(EMPTY_FORM);
       setTouched({});
