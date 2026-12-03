@@ -180,6 +180,10 @@ export function Services() {
               </span>
             </div>
             <h2 className="display-lg text-white max-w-[10ch]">What ships</h2>
+            <p className="mt-3 text-sm text-white/45 max-w-[42ch] leading-relaxed">
+              UX/UI design, web design, and product builds from one studio —
+              Figma to production, no separate handoff.
+            </p>
           </div>
           <p className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono">
             Figma → Production
@@ -221,9 +225,14 @@ export function Services() {
                 Figma systems
               </span>
             </div>
-            <h3 className="relative z-10 text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-              Design
-            </h3>
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
+                UX/UI design
+              </h3>
+              <p className="mt-2 text-sm text-white/40 max-w-[28ch] leading-relaxed">
+                Websites, SaaS, and app interfaces designed in Figma.
+              </p>
+            </div>
           </div>
 
           {/* ---- Develop ---- */}
@@ -242,9 +251,14 @@ export function Services() {
                 Next · Flutter · WP
               </span>
             </div>
-            <h3 className="relative z-10 text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-              Develop
-            </h3>
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
+                Web &amp; app build
+              </h3>
+              <p className="mt-2 text-sm text-white/40 max-w-[24ch] leading-relaxed">
+                Production sites and apps in Next.js, Flutter, or WordPress.
+              </p>
+            </div>
           </div>
 
           {/* ---- Zero Handoff ---- */}
@@ -265,9 +279,14 @@ export function Services() {
                 Same person
               </span>
             </div>
-            <h3 className="relative z-10 text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-              Zero Handoff
-            </h3>
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
+                Zero Handoff
+              </h3>
+              <p className="mt-2 text-sm text-white/40 max-w-[24ch] leading-relaxed">
+                Same person from wireframe to shipped product.
+              </p>
+            </div>
           </div>
 
           {/* ---- Motion ---- */}
@@ -292,9 +311,14 @@ export function Services() {
                 Scroll & micro
               </span>
             </div>
-            <h3 className="relative z-10 text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-              Motion
-            </h3>
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
+                Motion
+              </h3>
+              <p className="mt-2 text-sm text-white/40 max-w-[26ch] leading-relaxed">
+                Scroll storytelling and micro-interactions that convert.
+              </p>
+            </div>
           </div>
         </div>
       </div>

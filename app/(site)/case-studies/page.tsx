@@ -9,21 +9,21 @@ import { breadcrumbSchema } from '@/app/lib/schema'
 import { siteUrl } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Product Design Case Studies',
+  title: 'UX/UI & Web Design Case Studies',
   description:
-    'Case studies from Adnan Studios: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess — Zero Handoff from Figma to production.',
+    'UX/UI and web design case studies from Adnan Studios: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess — Zero Handoff from Figma to production.',
   openGraph: {
-    title: 'Product Design Case Studies | Adnan Studios',
+    title: 'UX/UI & Web Design Case Studies | Adnan Studios',
     description:
-      'Selected product design case studies: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess.',
+      'Selected UX/UI and web design case studies: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess.',
     url: `${siteUrl}/case-studies`,
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Product Design Case Studies | Adnan Studios',
+    title: 'UX/UI & Web Design Case Studies | Adnan Studios',
     description:
-      'Selected product design case studies designed and shipped end to end at Adnan Studios.',
+      'Selected UX/UI and web design case studies designed and shipped end to end at Adnan Studios.',
   },
   alternates: {
     canonical: `${siteUrl}/case-studies`,
@@ -34,9 +34,9 @@ export default function CaseStudiesIndexPage() {
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Product Design Case Studies',
+    name: 'UX/UI & Web Design Case Studies',
     description:
-      'Case studies from Adnan Studios covering Zero Handoff product design and development.',
+      'Case studies from Adnan Studios covering UX/UI design, web design, and Zero Handoff product development.',
     url: `${siteUrl}/case-studies`,
     isPartOf: {
       '@type': 'WebSite',

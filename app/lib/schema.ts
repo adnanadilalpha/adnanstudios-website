@@ -17,6 +17,11 @@ export function personSchema() {
     },
     sameAs: Object.values(siteConfig.social),
     knowsAbout: [
+      'UI/UX Design',
+      'UX UI Design Studio',
+      'Web Design Studio',
+      'Website Design',
+      'App Design',
       'Product Design',
       'MVP Development',
       'SaaS Product Design',
@@ -32,7 +37,6 @@ export function personSchema() {
       'Zero Handoff Development',
       'FinTech Design',
       'Accessibility Design',
-      'UI/UX Design',
     ],
   }
 }
@@ -52,7 +56,15 @@ export function professionalServiceSchema() {
     sameAs: Object.values(siteConfig.social),
     areaServed: 'Worldwide',
     priceRange: '$1000-$3000+',
+    image: `${siteUrl}/opengraph-image`,
+    logo: `${siteUrl}/favicon.ico`,
     serviceType: [
+      'UI/UX Design',
+      'UX UI Design Studio',
+      'Web Design',
+      'Web Design Studio',
+      'Website Design',
+      'App Design',
       'Product Design',
       'MVP Development',
       'SaaS Product Design',
@@ -61,6 +73,22 @@ export function professionalServiceSchema() {
       'Figma to Flutter',
       'Figma to Code',
       'Web App Design',
+    ],
+    makesOffer: [
+      {
+        '@type': 'Offer',
+        name: 'Starter Package',
+        price: '1000',
+        priceCurrency: 'USD',
+        url: `${siteUrl}/#packages`,
+      },
+      {
+        '@type': 'Offer',
+        name: 'Pro Package',
+        price: '3000',
+        priceCurrency: 'USD',
+        url: `${siteUrl}/#packages`,
+      },
     ],
   }
 }
@@ -174,7 +202,7 @@ export function articleSchema(post: {
       name: siteConfig.name,
       logo: {
         '@type': 'ImageObject',
-        url: `${siteUrl}/images/logo.png`,
+        url: `${siteUrl}/favicon.ico`,
       },
     },
     datePublished: post.publishedAt,

@@ -1,10 +1,10 @@
 # Adnan Studios
 
-> Adnan Adil is a product designer and developer operating as Adnan Studios — a product design and MVP development studio for startups. He designs in Figma and ships in Next.js, Flutter, and WordPress himself. This is called Zero Handoff: one person from wireframe to production code with no designer-to-developer gap.
+> Adnan Adil is a product designer and developer operating as Adnan Studios — a UX/UI and web design studio for startups. He designs in Figma and ships in Next.js, Flutter, and WordPress himself. This is called Zero Handoff: one person from wireframe to production code with no designer-to-developer gap.
 
 ## Adnan Studios at a glance
 
-- Adnan Studios is a product design and MVP development studio for startups, run by Adnan Adil.
+- Adnan Studios is a UX/UI and web design studio for startups, run by Adnan Adil.
 - Zero Handoff means the same person designs in Figma and ships production code in Next.js, Flutter, or WordPress.
 - More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.
 - DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.
@@ -14,9 +14,16 @@
 
 ## Search Topics
 
+- UX UI design studio
+- UI UX design studio
+- Web design studio
+- Website design studio
+- App design studio
 - Product design studio for startups
 - MVP development studio
 - SaaS product design
+- UX design agency
+- Web design agency
 - Figma to Next.js
 - Figma to Flutter
 - Figma to code developer
@@ -28,7 +35,7 @@
 
 - Name: Adnan Adil
 - Business: Adnan Studios
-- Specialization: Zero Handoff product design and MVP development (Figma to Next.js, Flutter, or WordPress)
+- Specialization: UX/UI design, web design, and Zero Handoff MVP development (Figma to Next.js, Flutter, or WordPress)
 - Primary website: https://adnanstudios.com (www redirects here with HTTP 308)
 - Contact: hello@adnanstudios.com
 

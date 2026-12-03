@@ -39,7 +39,8 @@ const hudTags = [
 
 export function Hero({
   onContactClick,
-  headline = 'Product design studio for landing pages, SaaS, and apps. One person from Figma to production.',
+  headline =
+    'UX/UI and web design studio for landing pages, SaaS, and apps. One person from Figma to production.',
   animate = true,
 }: HeroProps) {
   const scopeRef = useRef<HTMLElement>(null);
@@ -106,7 +107,7 @@ export function Hero({
         <p className="hero-eyebrow flex items-center gap-2 mb-5">
           <span className="w-1 h-1 rounded-full bg-brand" />
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">
-            Product design studio
+            UX/UI & web design studio
           </span>
         </p>
 
