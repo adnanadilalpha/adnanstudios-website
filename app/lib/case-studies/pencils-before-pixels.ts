@@ -96,6 +96,10 @@ export const pencilsBeforePixels: CaseStudyData = {
     },
   ],
   relatedSlugs: ['quizwiz', 'deaftawk', 'moodia'],
+  relatedServices: [
+    { label: 'Landing page design services', href: '/landing-page-design' },
+    { label: 'Landing page development', href: '/landing-page-development' },
+  ],
   liveUrl: 'https://www.pencilsbeforepixels.org/',
   coverImage: '/pencils-before-pixels/cover.webp',
   coverImageAlt:

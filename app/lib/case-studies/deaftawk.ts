@@ -99,6 +99,10 @@ export const deaftawk: CaseStudyData = {
     },
   ],
   relatedSlugs: ['quizwiz', 'moodia', 'pencils-before-pixels'],
+  relatedServices: [
+    { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
+    { label: 'Landing page design services', href: '/landing-page-design' },
+  ],
   liveUrl: 'https://b2b.deaftawk.com/signup',
   coverImage: '/images/deaftawk.webp',
   coverImageAlt:

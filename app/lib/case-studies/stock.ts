@@ -97,6 +97,10 @@ export const stock: CaseStudyData = {
     },
   ],
   relatedSlugs: ['deaftawk', 'quizwiz', 'hourcess'],
+  relatedServices: [
+    { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
+    { label: 'Landing page design services', href: '/landing-page-design' },
+  ],
   liveUrl: undefined,
   appStoreUrl: undefined,
   coverImage: '/stock/cover.webp',

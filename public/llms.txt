@@ -1,71 +1,55 @@
 # Adnan Studios
 
-> Adnan Adil is a product designer and developer operating as Adnan Studios — a UX/UI and web design studio for startups. He designs in Figma and ships in Next.js, Flutter, and WordPress himself. This is called Zero Handoff: one person from wireframe to production code with no designer-to-developer gap.
+> Adnan Adil operates Adnan Studios — a conversion-focused landing page design and development studio for startups, SaaS, and ecommerce brands. He designs in Figma and ships in Next.js, Flutter, and WordPress. This is called Zero Handoff: one person from wireframe to a live page with no designer-to-developer gap.
 
 ## Adnan Studios at a glance
 
-- Adnan Studios is a UX/UI and web design studio for startups, run by Adnan Adil.
-- Zero Handoff means the same person designs in Figma and ships production code in Next.js, Flutter, or WordPress.
+- Adnan Studios is a conversion-focused landing page design and development studio for startups, run by Adnan Adil.
+- Zero Handoff means the same person designs landing pages in Figma and ships production pages in Next.js, Flutter, or WordPress.
 - More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.
 - DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.
 - QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.
-- Packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.
+- Landing page packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.
 - Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.
 
 ## Search Topics
 
-- UX UI design studio
-- UI UX design studio
-- Web design studio
-- Website design studio
-- App design studio
-- Product design studio for startups
-- MVP development studio
-- SaaS product design
-- UX design agency
-- Web design agency
+- Landing page design services
+- Landing page design agency
+- Landing page designer
+- Landing page development
+- Landing page design and development
+- High converting landing page design
+- SaaS landing page design
+- Ecommerce landing page design
+- Landing page redesign
 - Figma to Next.js
-- Figma to Flutter
-- Figma to code developer
-- Landing page design
 - Zero Handoff
-- Web app design studio
 
 ## About
 
 - Name: Adnan Adil
 - Business: Adnan Studios
-- Specialization: UX/UI design, web design, and Zero Handoff MVP development (Figma to Next.js, Flutter, or WordPress)
-- Primary website: https://adnanstudios.com (www redirects here with HTTP 308)
+- Specialization: Landing page design and development (Figma to Next.js, WordPress, or Flutter web)
+- Primary website: https://adnanstudios.com
 - Contact: hello@adnanstudios.com
-
-## Key Facts
-
-- DeafTawk serves 68,000+ users with 3,200+ interpreters. Interpreter connection time dropped from ~60 minutes to under 30 seconds.
-- QuizWiz receives 60,000+ monthly visits with a 4.7 star review rating.
-- Multiple WD Awards recognitions (https://wdawards.com/).
-- Official Orpetron web design award judge (https://orpetron.com/account/).
-- Official Hostinger Partner — exclusive hosting discount via https://www.hostinger.com?REFERRALCODE=1SYEDADNANA80
-- Starter package: $1,000 for a landing page or small MVP slice, 2-4 week delivery.
-- Pro package: $3,000 for a product MVP (up to ~15 screens), 4-6 week delivery.
-- Custom package: scoped pricing for full products and ongoing work.
 
 ## Important Pages
 
 - Homepage: https://adnanstudios.com/
-- Case studies index: https://adnanstudios.com/case-studies
-- Insights (articles): https://adnanstudios.com/insights
-- DeafTawk case study: https://adnanstudios.com/case-studies/deaftawk
-- QuizWiz case study: https://adnanstudios.com/case-studies/quizwiz
-- MWS case study: https://adnanstudios.com/case-studies/stock
-- Moodia case study: https://adnanstudios.com/case-studies/moodia
-- Pencils Before Pixels case study (WD Awards nominee): https://adnanstudios.com/case-studies/pencils-before-pixels
-- DubDubai case study: https://adnanstudios.com/case-studies/dubdubai
-- Hourcess case study (studio iOS product): https://adnanstudios.com/case-studies/hourcess
-- Studio at a glance: https://adnanstudios.com/#about
-- Packages and pricing: https://adnanstudios.com/#packages
-- FAQ: https://adnanstudios.com/#faq
+- Landing page design services: https://adnanstudios.com/landing-page-design
+- SaaS landing page design: https://adnanstudios.com/saas-landing-page-design
+- Ecommerce landing page design: https://adnanstudios.com/ecommerce-landing-page-design
+- Landing page development: https://adnanstudios.com/landing-page-development
+- Landing page redesign: https://adnanstudios.com/landing-page-redesign
+- Case studies: https://adnanstudios.com/case-studies
+- Insights: https://adnanstudios.com/insights
+- Packages: https://adnanstudios.com/#packages
 - Book a call: https://calendly.com/adnanstudios
+
+## Services
+
+Adnan Studios offers landing page design and development with three packages: Starter ($1k), Pro ($3k), and Custom. All include Figma design and development by the same person. Platforms: Next.js, WordPress, Flutter web when needed. Not positioned as a full CRO / A/B testing agency.
 
 ## Contact & Profiles
 
@@ -73,10 +57,3 @@
 - Upwork: https://www.upwork.com/freelancers/adnanux
 - Contra: https://contra.com/adnanadiil
 - GitHub: https://github.com/adnanadilalpha
-- Hostinger Partner (discount): https://www.hostinger.com?REFERRALCODE=1SYEDADNANA80
-- WD Awards: https://wdawards.com/
-- Orpetron (judge): https://orpetron.com/account/
-
-## Services
-
-Adnan Studios offers three packages: Starter ($1k), Pro ($3k), and Custom (scoped quote). All packages include Figma design and development by the same person — Next.js, Flutter, or WordPress depending on the product. No separate developer handoff required.

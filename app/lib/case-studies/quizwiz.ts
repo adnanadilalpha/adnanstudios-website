@@ -102,6 +102,10 @@ export const quizwiz: CaseStudyData = {
     },
   ],
   relatedSlugs: ['deaftawk', 'pencils-before-pixels', 'moodia'],
+  relatedServices: [
+    { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
+    { label: 'Landing page design services', href: '/landing-page-design' },
+  ],
   liveUrl: 'https://quizwiz2.onescreensolutions.com/',
   coverImage: '/quizwiz/cover.webp',
   coverImageAlt: 'QuizWiz AI quiz generator product cover with desktop and mobile frames',

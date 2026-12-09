@@ -97,6 +97,10 @@ export const hourcess: CaseStudyData = {
     },
   ],
   relatedSlugs: ['moodia', 'stock', 'pencils-before-pixels'],
+  relatedServices: [
+    { label: 'Landing page design services', href: '/landing-page-design' },
+    { label: 'Landing page development', href: '/landing-page-development' },
+  ],
   liveUrl: 'https://hourcess.vercel.app',
   appStoreUrl: 'https://apps.apple.com/app/hourcess/id6805960292',
   coverImage: '/hourcess/cover.webp',

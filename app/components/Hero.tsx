@@ -2,6 +2,7 @@
 
 import { useLayoutEffect, useRef } from 'react';
 import dynamic from 'next/dynamic';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { gsap } from 'gsap';
 import { Marquee } from './ui/Marquee';
@@ -40,7 +41,7 @@ const hudTags = [
 export function Hero({
   onContactClick,
   headline =
-    'UX/UI and web design studio for landing pages, SaaS, and apps. One person from Figma to production.',
+    'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
   animate = true,
 }: HeroProps) {
   const scopeRef = useRef<HTMLElement>(null);
@@ -107,7 +108,7 @@ export function Hero({
         <p className="hero-eyebrow flex items-center gap-2 mb-5">
           <span className="w-1 h-1 rounded-full bg-brand" />
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">
-            UX/UI & web design studio
+            Landing page design studio
           </span>
         </p>
 
@@ -117,7 +118,13 @@ export function Hero({
           </span>
           <span className="block overflow-hidden">
             <span className="hero-word inline-block">
-              Design <span className="text-brand">→ Ship.</span>
+              Landing pages designed to{' '}
+              <span className="text-brand">convert.</span>
+            </span>
+          </span>
+          <span className="block overflow-hidden">
+            <span className="hero-word inline-block text-[0.72em] text-white/70">
+              Built to perform.
             </span>
           </span>
         </h1>
@@ -134,6 +141,12 @@ export function Hero({
             Start a project
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
           </button>
+          <Link
+            href="/landing-page-design"
+            className="hero-cta inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-white/15 text-sm font-medium text-white/70 hover:text-white hover:border-white/35 transition-colors"
+          >
+            Landing page services
+          </Link>
           <button
             onClick={() => scrollToSection('projects')}
             className="hero-cta inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-white/15 text-sm font-medium text-white/70 hover:text-white hover:border-white/35 transition-colors"

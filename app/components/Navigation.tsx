@@ -35,6 +35,10 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
   const isSubpage = variant === 'subpage' || pathname !== '/';
   const isInsights = pathname.startsWith('/insights');
   const isCaseStudies = pathname.startsWith('/case-studies');
+  const isServices =
+    pathname.includes('landing-page') ||
+    pathname.includes('saas-landing') ||
+    pathname.includes('ecommerce-landing');
   const isArticle = pathname.startsWith('/insights/') && pathname !== '/insights';
 
   const [activeSection, setActiveSection] = useState('hero');
@@ -102,7 +106,9 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
       ? 'Insights'
       : isCaseStudies
         ? 'Case studies'
-        : 'Page';
+        : isServices
+          ? 'Services'
+          : 'Page';
 
   return (
     <>
@@ -173,6 +179,19 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
                   </button>
                 );
               })}
+              <Link
+                href="/landing-page-design"
+                className={`px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.15em] transition-colors ${
+                  pathname.includes('landing-page') || pathname.includes('saas-landing') || pathname.includes('ecommerce-landing')
+                    ? 'text-white'
+                    : 'text-white/40 hover:text-white/80'
+                }`}
+              >
+                {(pathname.includes('landing-page') || pathname.includes('saas-landing') || pathname.includes('ecommerce-landing')) && (
+                  <span className="inline-block w-1 h-1 rounded-full bg-brand mr-1.5 align-middle" />
+                )}
+                Services
+              </Link>
               <Link
                 href="/case-studies"
                 className={`px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.15em] transition-colors ${
@@ -292,11 +311,13 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
             >
               {[
                 ...navItems,
+                { label: 'Landing page services', id: '__services' },
                 { label: 'Case studies', id: '__cases' },
                 { label: 'Insights', id: '__insights' },
               ].map((item, i) => {
                   const isInsightsLink = item.id === '__insights';
                   const isCasesLink = item.id === '__cases';
+                  const isServicesLink = item.id === '__services';
                   const inner = (
                     <motion.span
                       initial={{ y: 40, opacity: 0 }}
@@ -313,6 +334,19 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
                       </span>
                     </motion.span>
                   );
+
+                  if (isServicesLink) {
+                    return (
+                      <Link
+                        key={item.id}
+                        href="/landing-page-design"
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="py-3 text-left"
+                      >
+                        {inner}
+                      </Link>
+                    );
+                  }
 
                   if (isCasesLink) {
                     return (

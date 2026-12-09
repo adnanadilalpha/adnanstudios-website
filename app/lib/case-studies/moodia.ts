@@ -93,6 +93,10 @@ export const moodia: CaseStudyData = {
     },
   ],
   relatedSlugs: ['deaftawk', 'hourcess', 'quizwiz'],
+  relatedServices: [
+    { label: 'Landing page redesign', href: '/landing-page-redesign' },
+    { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
+  ],
   liveUrl: undefined,
   coverImage: '/images/moodia.webp',
   coverImageAlt: 'Moodia mental health platform case study cover',

@@ -75,6 +75,11 @@ export function Footer({ onContactClick }: FooterProps) {
 
   const indexLinks = [
     { name: 'Studio', href: '/#about' },
+    { name: 'Landing page design', href: '/landing-page-design' },
+    { name: 'SaaS landing pages', href: '/saas-landing-page-design' },
+    { name: 'Ecommerce landing pages', href: '/ecommerce-landing-page-design' },
+    { name: 'Landing page development', href: '/landing-page-development' },
+    { name: 'Landing page redesign', href: '/landing-page-redesign' },
     { name: 'Case studies', href: '/case-studies' },
     { name: 'Insights', href: '/insights' },
     { name: 'Pricing', href: '/#packages' },

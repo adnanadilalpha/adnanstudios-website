@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useLayoutEffect, useCallback } from 'react';
+import Link from 'next/link';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -179,15 +180,20 @@ export function Services() {
                 Services
               </span>
             </div>
-            <h2 className="display-lg text-white max-w-[10ch]">What ships</h2>
+            <h2 className="display-lg text-white max-w-[14ch]">
+              Landing page services
+            </h2>
             <p className="mt-3 text-sm text-white/45 max-w-[42ch] leading-relaxed">
-              UX/UI design, web design, and product builds from one studio —
-              Figma to production, no separate handoff.
+              Conversion-focused UX, Figma design, and a live Next.js or
+              WordPress build — Zero Handoff from one studio.
             </p>
           </div>
-          <p className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono">
-            Figma → Production
-          </p>
+          <Link
+            href="/landing-page-design"
+            className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono hover:text-brand transition-colors"
+          >
+            All services →
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-4 md:auto-rows-[minmax(150px,1fr)] border border-white/[0.08] md:min-h-[480px]">
@@ -227,10 +233,10 @@ export function Services() {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-                UX/UI design
+                Landing page UX
               </h3>
               <p className="mt-2 text-sm text-white/40 max-w-[28ch] leading-relaxed">
-                Websites, SaaS, and app interfaces designed in Figma.
+                Offer hierarchy, proof, and CTAs designed to convert.
               </p>
             </div>
           </div>
@@ -253,10 +259,10 @@ export function Services() {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-                Web &amp; app build
+                Live development
               </h3>
               <p className="mt-2 text-sm text-white/40 max-w-[24ch] leading-relaxed">
-                Production sites and apps in Next.js, Flutter, or WordPress.
+                Figma to Next.js or WordPress — same person ships the page.
               </p>
             </div>
           </div>

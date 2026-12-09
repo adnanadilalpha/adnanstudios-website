@@ -6,9 +6,9 @@ export const deliveryStackOr = 'Next.js, Flutter, or WordPress'
 export const siteConfig = {
   name: 'Adnan Studios',
   owner: 'Adnan Adil',
-  title: 'UX/UI & Web Design Studio for Startups | Adnan Studios',
+  title: 'Landing Page Design & Development Studio | Adnan Studios',
   description:
-    'UX/UI and web design studio that designs in Figma and ships in Next.js, Flutter, or WordPress. Zero Handoff packages from $1K — book a call to start your project.',
+    'Adnan Studios designs and develops high-converting landing pages for startups, SaaS and ecommerce brands. From conversion-focused UX and Figma to a fully built Next.js or WordPress page.',
   gaId: 'G-Q8QVJBXH5Z',
   /** Microsoft Clarity project ID (Settings → Overview). Empty disables Clarity. */
   clarityId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || '',
@@ -30,12 +30,12 @@ export const siteConfig = {
 
 /** Plain-language facts for AI crawlers and the homepage glance block. */
 export const studioAtAGlance = [
-  'Adnan Studios is a UX/UI and web design studio for startups, run by Adnan Adil.',
-  'Zero Handoff means the same person designs in Figma and ships production code in Next.js, Flutter, or WordPress.',
+  'Adnan Studios is a conversion-focused landing page design and development studio for startups, run by Adnan Adil.',
+  'Zero Handoff means the same person designs landing pages in Figma and ships production pages in Next.js, Flutter, or WordPress.',
   'More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.',
   'DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.',
   'QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.',
-  'Packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.',
+  'Landing page packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.',
   'Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.',
 ] as const
 

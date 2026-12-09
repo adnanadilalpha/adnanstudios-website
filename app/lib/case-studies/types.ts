@@ -51,6 +51,8 @@ export type CaseStudyData = {
   stack: string[]
   faqs: CaseStudyFaq[]
   relatedSlugs: string[]
+  /** Related commercial service pages for internal SEO linking. */
+  relatedServices?: Array<{ label: string; href: string }>
   liveUrl?: string
   appStoreUrl?: string
   coverImage: string

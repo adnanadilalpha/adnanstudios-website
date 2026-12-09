@@ -17,7 +17,7 @@ export const SiteSettings: GlobalConfig = {
       label: 'Hero subheadline',
       required: true,
       defaultValue:
-        'Product design studio for landing pages, SaaS, and apps. One person from Figma to production.',
+        'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
       admin: {
         description:
           'The line below the main headline on the homepage hero.',

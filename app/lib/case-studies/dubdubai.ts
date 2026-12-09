@@ -95,6 +95,10 @@ export const dubdubai: CaseStudyData = {
     },
   ],
   relatedSlugs: ['stock', 'hourcess', 'quizwiz'],
+  relatedServices: [
+    { label: 'Ecommerce landing page design', href: '/ecommerce-landing-page-design' },
+    { label: 'Landing page design services', href: '/landing-page-design' },
+  ],
   liveUrl: 'https://www.dubdubai.com',
   coverImage: '/dubdubai/cover.webp',
   coverImageAlt: 'DubDubai UAE classifieds marketplace case study cover',

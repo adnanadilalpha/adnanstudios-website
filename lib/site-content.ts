@@ -10,7 +10,7 @@ export interface SiteContent {
 
 const defaults: SiteContent = {
   heroHeadline:
-    'UX/UI and web design studio for landing pages, SaaS, and apps. One person from Figma to production.',
+    'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
   faqItems: defaultFaqItems,
 }
 

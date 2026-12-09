@@ -347,6 +347,27 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps) {
             </Link>
           </div>
 
+          {data.relatedServices && data.relatedServices.length > 0 && (
+            <div className="text-left border-t border-[#e5e5e5] pt-10 mb-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#737373] mb-5">
+                Related services
+              </p>
+              <ul className="flex flex-wrap gap-3">
+                {data.relatedServices.map((service) => (
+                  <li key={service.href}>
+                    <Link
+                      href={service.href}
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-[#e5e5e5] rounded-full text-sm text-[#404040] hover:border-[#34A983] hover:text-[#34A983] transition-colors"
+                    >
+                      {service.label}
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {related.length > 0 && (
             <div className="text-left border-t border-[#e5e5e5] pt-10">
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#737373] mb-5">

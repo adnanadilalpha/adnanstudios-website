@@ -6,13 +6,13 @@ import { siteUrl } from '@/app/lib/site'
 import { Breadcrumbs } from '@/app/components/Breadcrumbs'
 
 export const metadata: Metadata = {
-  title: 'Insights on UX/UI Design, Web Design, and Zero Handoff',
+  title: 'Insights on Landing Page Design and Conversion',
   description:
-    'Articles on UX/UI design, web design studios, Zero Handoff workflows, Figma to production, MVP scoping, and shipping without a designer-to-developer gap.',
+    'Articles on landing page design cost, high-converting pages, SaaS landers, redesigns, and Figma to Next.js development from Adnan Studios.',
   openGraph: {
     title: 'Insights | Adnan Studios',
     description:
-      'Articles on UX/UI and web design, shipping in Next.js, Flutter, or WordPress, and building products end to end.',
+      'Practical articles on landing page design, development, and conversion-focused UX.',
     url: `${siteUrl}/insights`,
     type: 'website',
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Insights | Adnan Studios',
     description:
-      'Articles on UX/UI and web design, shipping in Next.js, Flutter, or WordPress, and building products end to end.',
+      'Practical articles on landing page design, development, and conversion-focused UX.',
   },
   alternates: {
     canonical: `${siteUrl}/insights`,

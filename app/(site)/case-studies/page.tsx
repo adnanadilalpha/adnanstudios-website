@@ -9,21 +9,21 @@ import { breadcrumbSchema } from '@/app/lib/schema'
 import { siteUrl } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'UX/UI & Web Design Case Studies',
+  title: 'Landing Page & Product Design Case Studies',
   description:
-    'UX/UI and web design case studies from Adnan Studios: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess — Zero Handoff from Figma to production.',
+    'Case studies from Adnan Studios spanning landing pages, SaaS, and product work: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess.',
   openGraph: {
-    title: 'UX/UI & Web Design Case Studies | Adnan Studios',
+    title: 'Landing Page & Product Design Case Studies | Adnan Studios',
     description:
-      'Selected UX/UI and web design case studies: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess.',
+      'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
     url: `${siteUrl}/case-studies`,
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'UX/UI & Web Design Case Studies | Adnan Studios',
+    title: 'Landing Page & Product Design Case Studies | Adnan Studios',
     description:
-      'Selected UX/UI and web design case studies designed and shipped end to end at Adnan Studios.',
+      'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
   },
   alternates: {
     canonical: `${siteUrl}/case-studies`,
@@ -34,9 +34,9 @@ export default function CaseStudiesIndexPage() {
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'UX/UI & Web Design Case Studies',
+    name: 'Landing Page & Product Design Case Studies',
     description:
-      'Case studies from Adnan Studios covering UX/UI design, web design, and Zero Handoff product development.',
+      'Case studies from Adnan Studios covering landing page design, SaaS product work, and Zero Handoff development.',
     url: `${siteUrl}/case-studies`,
     isPartOf: {
       '@type': 'WebSite',

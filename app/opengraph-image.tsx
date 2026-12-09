@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og'
 import { siteConfig } from './lib/site'
 
 export const runtime = 'edge'
-export const alt = 'Adnan Studios — UX/UI and web design studio'
+export const alt = 'Adnan Studios — landing page design and development studio'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -46,7 +46,7 @@ export default function OpenGraphImage() {
               color: 'rgba(255,255,255,0.45)',
             }}
           >
-            UX/UI & Web Design Studio
+            Landing Page Design Studio
           </div>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
@@ -63,14 +63,15 @@ export default function OpenGraphImage() {
           </div>
           <div
             style={{
-              fontSize: 56,
+              fontSize: 48,
               fontWeight: 600,
               letterSpacing: '-0.03em',
               color: '#ffffff',
               lineHeight: 1.05,
             }}
           >
-            Design <span style={{ color: '#34A983' }}>→ Ship.</span>
+            Landing pages designed to{' '}
+            <span style={{ color: '#34A983' }}>convert.</span>
           </div>
           <div
             style={{
@@ -81,8 +82,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.35,
             }}
           >
-            Figma to production in Next.js, Flutter, or WordPress. Packages from
-            $1K.
+            Figma to a live Next.js or WordPress page. Packages from $1K.
           </div>
         </div>
         <div

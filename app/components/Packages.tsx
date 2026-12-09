@@ -22,7 +22,7 @@ export const packageTiers = [
     price: '$1K',
     weeks: '2–4 wk',
     scope: 35,
-    specs: ['Landing or MVP slice', 'Up to 6 screens', 'UX/UI design + build'],
+    specs: ['Landing page or MVP slice', 'Up to 6 screens', 'Design + live build'],
     highlight: false,
     prefill: {
       budget: '1k',
@@ -135,8 +135,8 @@ export function Packages({ onContactClick }: PackagesProps) {
             </div>
             <h2 className="display-lg text-white">Packages</h2>
             <p className="mt-3 text-sm text-white/45 max-w-[40ch] leading-relaxed">
-              UX/UI design and development included. Start from $1K — book a
-              call to pick the right scope.
+              Landing page design and development included. Start from $1K —
+              book a call to pick the right scope.
             </p>
           </div>
           <p className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono">
