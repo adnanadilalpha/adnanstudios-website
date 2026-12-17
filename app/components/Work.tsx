@@ -183,7 +183,7 @@ export function Work({ onContactClick }: WorkProps) {
                   href={project.caseStudy}
                   className="absolute bottom-3 left-[3rem] sm:left-[5rem] text-[11px] font-mono uppercase tracking-[0.15em] text-white/25 hover:text-brand transition-colors"
                 >
-                  Case study ↗
+                  View project ↗
                 </Link>
               )}
             </article>

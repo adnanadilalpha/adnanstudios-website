@@ -3,7 +3,7 @@ import type { ServicePageData } from './types'
 export const landingPageDevelopment: ServicePageData = {
   slug: 'landing-page-development',
   title: 'Landing Page Development',
-  metaTitle: 'Landing Page Development From Figma to Live Website | Adnan Studios',
+  metaTitle: 'Landing Page Development | Adnan Studios',
   metaDescription:
     'Landing page development from Figma to a live website. Next.js or WordPress builds by the same person who designed the page — Zero Handoff at Adnan Studios.',
   keywords: [

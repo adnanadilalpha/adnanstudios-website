@@ -1,7 +1,5 @@
 import { ImageResponse } from 'next/og'
-import { siteConfig } from './lib/site'
 
-export const runtime = 'edge'
 export const alt = 'Adnan Studios — landing page design and development studio'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
@@ -19,27 +17,41 @@ export default function OpenGraphImage() {
           background: '#0a0a0a',
           padding: '64px 72px',
           fontFamily: 'sans-serif',
+          position: 'relative',
         }}
       >
         <div
           style={{
             position: 'absolute',
-            inset: 0,
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            display: 'flex',
             background:
               'radial-gradient(ellipse at 85% 15%, rgba(52,169,131,0.28), transparent 50%), radial-gradient(ellipse at 10% 90%, rgba(52,169,131,0.12), transparent 45%)',
           }}
         />
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            position: 'relative',
+          }}
+        >
           <div
             style={{
               width: 10,
               height: 10,
               borderRadius: 999,
               background: '#34A983',
+              display: 'flex',
             }}
           />
           <div
             style={{
+              display: 'flex',
               fontSize: 22,
               letterSpacing: '0.28em',
               textTransform: 'uppercase',
@@ -49,9 +61,17 @@ export default function OpenGraphImage() {
             Landing Page Design Studio
           </div>
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 18,
+            position: 'relative',
+          }}
+        >
           <div
             style={{
+              display: 'flex',
               fontSize: 84,
               fontWeight: 600,
               letterSpacing: '-0.04em',
@@ -59,10 +79,11 @@ export default function OpenGraphImage() {
               lineHeight: 1.02,
             }}
           >
-            {siteConfig.name}
+            Adnan Studios
           </div>
           <div
             style={{
+              display: 'flex',
               fontSize: 48,
               fontWeight: 600,
               letterSpacing: '-0.03em',
@@ -70,11 +91,11 @@ export default function OpenGraphImage() {
               lineHeight: 1.05,
             }}
           >
-            Landing pages designed to{' '}
-            <span style={{ color: '#34A983' }}>convert.</span>
+            Landing pages designed to convert.
           </div>
           <div
             style={{
+              display: 'flex',
               marginTop: 8,
               fontSize: 28,
               color: 'rgba(255,255,255,0.5)',
@@ -94,10 +115,11 @@ export default function OpenGraphImage() {
             paddingTop: 28,
             color: 'rgba(255,255,255,0.4)',
             fontSize: 22,
+            position: 'relative',
           }}
         >
-          <div>adnanstudios.com</div>
-          <div style={{ color: '#34A983' }}>Book a call</div>
+          <div style={{ display: 'flex' }}>adnanstudios.com</div>
+          <div style={{ display: 'flex', color: '#34A983' }}>Book a call</div>
         </div>
       </div>
     ),

@@ -70,15 +70,28 @@ export function StudioGlance({ onContactClick }: StudioGlanceProps) {
           <ol className="lg:col-span-8 space-y-0 border-t border-white/[0.08]">
             {studioAtAGlance.map((fact, i) => (
               <li
-                key={fact}
+                key={fact.text}
                 className="glance-item flex gap-5 sm:gap-8 py-5 sm:py-6 border-b border-white/[0.08]"
               >
                 <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-brand/80 tabular-nums pt-1 shrink-0">
                   {String(i + 1).padStart(2, '0')}
                 </span>
-                <p className="text-sm sm:text-base text-white/70 leading-relaxed">
-                  {fact}
-                </p>
+                <div className="space-y-2">
+                  <p className="text-sm sm:text-base text-white/70 leading-relaxed">
+                    {fact.text}
+                  </p>
+                  {'href' in fact && fact.href ? (
+                    <Link
+                      href={fact.href}
+                      {...(fact.href.startsWith('http')
+                        ? { target: '_blank', rel: 'noopener noreferrer' }
+                        : {})}
+                      className="inline-flex text-sm text-brand hover:text-brand-light transition-colors"
+                    >
+                      {fact.linkLabel} →
+                    </Link>
+                  ) : null}
+                </div>
               </li>
             ))}
           </ol>

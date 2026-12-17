@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { getAllInsights } from '@/app/lib/insights-cms'
-import { siteUrl } from '@/app/lib/site'
+import { siteUrl, socialShareImage } from '@/app/lib/site'
 import { Breadcrumbs } from '@/app/components/Breadcrumbs'
 
 export const metadata: Metadata = {
-  title: 'Insights on Landing Page Design and Conversion',
+  title: 'Landing Page Design Insights',
   description:
     'Articles on landing page design cost, high-converting pages, SaaS landers, redesigns, and Figma to Next.js development from Adnan Studios.',
   openGraph: {
@@ -15,12 +15,14 @@ export const metadata: Metadata = {
       'Practical articles on landing page design, development, and conversion-focused UX.',
     url: `${siteUrl}/insights`,
     type: 'website',
+    images: [socialShareImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Insights | Adnan Studios',
     description:
       'Practical articles on landing page design, development, and conversion-focused UX.',
+    images: [socialShareImage.url],
   },
   alternates: {
     canonical: `${siteUrl}/insights`,

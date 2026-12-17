@@ -108,7 +108,7 @@ export const deaftawk: CaseStudyData = {
   coverImageAlt:
     'DeafTawk case study cover showing the enterprise accessibility product experience',
   brandBg: '#0f172a',
-  metaTitle: 'DeafTawk Case Study — Enterprise Accessibility Platform | Adnan Studios',
+  metaTitle: 'DeafTawk Accessibility Platform Case Study | Adnan Studios',
   metaDescription:
     'Case study: DeafTawk real-time sign language interpretation. Product design that cut wait time from ~60 minutes to under 30 seconds for 68K+ users and 3,200+ interpreters.',
   keywords: [

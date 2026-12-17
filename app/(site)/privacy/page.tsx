@@ -28,7 +28,15 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Introduction</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Adnan Adil ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our portfolio website.
+                Adnan Adil ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our{' '}
+                <Link href="/" className="text-gray-900 underline underline-offset-2">
+                  Adnan Studios
+                </Link>{' '}
+                website, including pages about{' '}
+                <Link href="/landing-page-design" className="text-gray-900 underline underline-offset-2">
+                  landing page design services
+                </Link>
+                .
               </p>
             </section>
 
@@ -137,7 +145,15 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Contact Us</h2>
               <p className="text-gray-700 leading-relaxed">
-                If you have any questions about this Privacy Policy, please contact us through the contact form on our website or via the contact information provided.
+                If you have any questions about this Privacy Policy, please contact us through the contact form on our{' '}
+                <Link href="/" className="text-gray-900 underline underline-offset-2">
+                  homepage
+                </Link>
+                , review our{' '}
+                <Link href="/terms" className="text-gray-900 underline underline-offset-2">
+                  terms of service
+                </Link>
+                , or use the contact information provided.
               </p>
             </section>
           </div>

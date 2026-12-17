@@ -271,7 +271,7 @@ export function FeaturedWork() {
                       href={project.links.caseStudy!}
                       className="inline-flex items-center gap-2 bg-white text-[#0a0a0a] px-5 py-2.5 rounded-full text-sm font-medium"
                     >
-                      Case study
+                      View project
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                     {project.links.liveDemo && (
@@ -345,7 +345,7 @@ export function FeaturedWork() {
                         href={project.links.caseStudy!}
                         className="group inline-flex items-center gap-2.5 bg-white text-[#0a0a0a] px-6 py-3 rounded-full text-sm font-medium hover:bg-brand hover:text-white transition-colors"
                       >
-                        Case study
+                        View project
                         <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                       </Link>
                       {project.links.liveDemo && (

@@ -5,11 +5,12 @@ import { fontBody, fontDisplay, fontMono } from './fonts'
 import { GoogleAnalytics } from './components/GoogleAnalytics'
 import { MicrosoftClarity } from './components/MicrosoftClarity'
 import {
+  organizationSchema,
   personSchema,
   professionalServiceSchema,
   serviceSchemas,
 } from './lib/schema'
-import { siteConfig, siteUrl } from './lib/site'
+import { siteConfig, siteUrl, socialShareImage } from './lib/site'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,6 +44,7 @@ export const metadata: Metadata = {
   publisher: siteConfig.name,
   icons: {
     icon: [{ url: '/favicon.ico', sizes: 'any' }],
+    apple: [{ url: '/apple-icon', sizes: '180x180', type: 'image/png' }],
   },
   formatDetection: {
     email: false,
@@ -56,11 +58,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: siteConfig.title,
     description: siteConfig.description,
+    images: [socialShareImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: siteConfig.title,
     description: siteConfig.description,
+    images: [socialShareImage.url],
     creator: '@adnanadil',
   },
   robots: {
@@ -95,7 +99,7 @@ export default function RootLayout({
     url: siteUrl,
     description: siteConfig.description,
     publisher: {
-      '@type': 'ProfessionalService',
+      '@type': 'Organization',
       '@id': `${siteUrl}/#organization`,
       name: siteConfig.name,
     },
@@ -111,6 +115,10 @@ export default function RootLayout({
       className={`${fontBody.variable} ${fontDisplay.variable} ${fontMono.variable}`}
     >
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema()) }}

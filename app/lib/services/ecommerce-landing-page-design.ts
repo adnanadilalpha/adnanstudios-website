@@ -5,7 +5,7 @@ export const ecommerceLandingPageDesign: ServicePageData = {
   title: 'Ecommerce Landing Page Design',
   metaTitle: 'Ecommerce & Campaign Landing Page Design | Adnan Studios',
   metaDescription:
-    'Ecommerce and campaign landing page design for product sales, marketplace discovery, and promotions. Figma UX plus Next.js or WordPress build from Adnan Studios.',
+    'Ecommerce and campaign landing page design for product sales and promotions. Figma UX plus Next.js or WordPress build.',
   keywords: [
     'ecommerce landing page design',
     'product landing page design',

@@ -7,7 +7,7 @@ import {
   getInsightBySlug,
   getRelatedInsights,
 } from '@/app/lib/insights-cms'
-import { siteUrl, siteConfig } from '@/app/lib/site'
+import { siteUrl, siteConfig, socialShareImage } from '@/app/lib/site'
 import { articleSchema } from '@/app/lib/schema'
 import { Breadcrumbs } from '@/app/components/Breadcrumbs'
 import { ArticleTracker } from '@/app/components/ArticleTracker'
@@ -43,11 +43,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
       authors: [siteConfig.owner],
+      images: [socialShareImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: post.title,
       description: post.description,
+      images: [socialShareImage.url],
     },
     alternates: {
       canonical: `${siteUrl}/insights/${post.slug}`,

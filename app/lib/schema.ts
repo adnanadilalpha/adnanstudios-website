@@ -38,14 +38,34 @@ export function personSchema() {
   }
 }
 
-export function professionalServiceSchema() {
+export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
+    '@type': 'Organization',
     '@id': organizationId,
     name: siteConfig.name,
     url: siteUrl,
     description: siteConfig.description,
+    logo: `${siteUrl}/apple-icon`,
+    sameAs: Object.values(siteConfig.social),
+    founder: {
+      '@type': 'Person',
+      name: siteConfig.owner,
+    },
+  }
+}
+
+export function professionalServiceSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${siteUrl}/#service`,
+    name: siteConfig.name,
+    url: siteUrl,
+    description: siteConfig.description,
+    parentOrganization: {
+      '@id': organizationId,
+    },
     founder: {
       '@type': 'Person',
       name: siteConfig.owner,
@@ -54,7 +74,7 @@ export function professionalServiceSchema() {
     areaServed: 'Worldwide',
     priceRange: '$1000-$3000+',
     image: `${siteUrl}/opengraph-image`,
-    logo: `${siteUrl}/favicon.ico`,
+    logo: `${siteUrl}/apple-icon`,
     serviceType: [
       'Landing Page Design',
       'Landing Page Design Services',

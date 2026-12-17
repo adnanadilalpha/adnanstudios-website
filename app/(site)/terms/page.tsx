@@ -48,7 +48,23 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Services</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Adnan Adil provides product design, UX strategy, and full-stack development services. All services are provided subject to separate service agreements that will be executed prior to the commencement of work.
+                Adnan Studios provides{' '}
+                <Link href="/landing-page-design" className="text-gray-900 underline underline-offset-2">
+                  landing page design services
+                </Link>
+                ,{' '}
+                <Link href="/landing-page-development" className="text-gray-900 underline underline-offset-2">
+                  landing page development
+                </Link>
+                , UX strategy, and related product work. All services are provided subject to separate service agreements that will be executed prior to the commencement of work. See the{' '}
+                <Link href="/" className="text-gray-900 underline underline-offset-2">
+                  homepage
+                </Link>{' '}
+                and{' '}
+                <Link href="/#packages" className="text-gray-900 underline underline-offset-2">
+                  packages
+                </Link>{' '}
+                for current offers.
               </p>
             </section>
 
@@ -127,7 +143,15 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Contact Information</h2>
               <p className="text-gray-700 leading-relaxed">
-                If you have any questions about these Terms of Service, please contact us through the contact form on our website or via the contact information provided.
+                If you have any questions about these Terms of Service, please contact us through the contact form on our{' '}
+                <Link href="/" className="text-gray-900 underline underline-offset-2">
+                  homepage
+                </Link>
+                , read the{' '}
+                <Link href="/privacy" className="text-gray-900 underline underline-offset-2">
+                  privacy policy
+                </Link>
+                , or use the contact information provided.
               </p>
             </section>
           </div>

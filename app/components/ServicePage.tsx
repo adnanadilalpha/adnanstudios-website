@@ -169,7 +169,7 @@ export function ServicePage({ data }: { data: ServicePageData }) {
                 </h3>
                 <p className="text-sm text-white/45 leading-relaxed mb-5">{project.body}</p>
                 <span className="inline-flex items-center gap-1.5 text-sm text-white/55 group-hover:text-brand transition-colors">
-                  Case study
+                  View project
                   <ArrowUpRight className="w-4 h-4" />
                 </span>
               </Link>

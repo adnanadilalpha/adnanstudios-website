@@ -6,7 +6,7 @@ import { Breadcrumbs } from '@/app/components/Breadcrumbs'
 import { SiteShell } from '@/app/components/SiteShell'
 import { caseStudyIndex } from '@/app/lib/case-study-index'
 import { breadcrumbSchema } from '@/app/lib/schema'
-import { siteUrl } from '@/app/lib/site'
+import { siteUrl, socialShareImage } from '@/app/lib/site'
 
 export const metadata: Metadata = {
   title: 'Landing Page & Product Design Case Studies',
@@ -18,12 +18,14 @@ export const metadata: Metadata = {
       'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
     url: `${siteUrl}/case-studies`,
     type: 'website',
+    images: [socialShareImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Landing Page & Product Design Case Studies | Adnan Studios',
     description:
       'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
+    images: [socialShareImage.url],
   },
   alternates: {
     canonical: `${siteUrl}/case-studies`,
