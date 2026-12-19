@@ -181,18 +181,19 @@ export function Services() {
               </span>
             </div>
             <h2 className="display-lg text-white max-w-[14ch]">
-              Landing page services
+              Product & conversion
             </h2>
             <p className="mt-3 text-sm text-white/45 max-w-[42ch] leading-relaxed">
-              Conversion-focused UX, Figma design, and a live Next.js or
-              WordPress build — Zero Handoff from one studio.
+              Strategy, conversion and onboarding UX/UI, and production
+              engineering for founder-led startups and SaaS. Zero Handoff —
+              one studio.
             </p>
           </div>
           <Link
             href="/landing-page-design"
             className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono hover:text-brand transition-colors"
           >
-            All services →
+            Service pages →
           </Link>
         </div>
 
@@ -233,10 +234,10 @@ export function Services() {
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-                Landing page UX
+                Strategy & UX
               </h3>
               <p className="mt-2 text-sm text-white/40 max-w-[28ch] leading-relaxed">
-                Offer hierarchy, proof, and CTAs designed to convert.
+                Offer, onboarding, and the path from first visit to activation.
               </p>
             </div>
           </div>
@@ -254,15 +255,15 @@ export function Services() {
             <div className="relative z-10 inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
               <span className="w-1 h-1 rounded-full bg-brand" />
               <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/50">
-                Next · Flutter · WP
+                Live build
               </span>
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-                Live development
+                Production
               </h3>
-              <p className="mt-2 text-sm text-white/40 max-w-[24ch] leading-relaxed">
-                Figma to Next.js or WordPress — same person ships the page.
+              <p className="mt-2 text-sm text-white/40 max-w-[26ch] leading-relaxed">
+                Next.js, Flutter, WordPress, or Framer — the same studio ships it.
               </p>
             </div>
           </div>
@@ -290,7 +291,7 @@ export function Services() {
                 Zero Handoff
               </h3>
               <p className="mt-2 text-sm text-white/40 max-w-[24ch] leading-relaxed">
-                Same person from wireframe to shipped product.
+                Strategy, UX/UI, and engineering stay with one studio.
               </p>
             </div>
           </div>
@@ -314,15 +315,15 @@ export function Services() {
             <div className="relative z-10 inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
               <span className="w-1 h-1 rounded-full bg-brand" />
               <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/50">
-                Scroll & micro
+                First session
               </span>
             </div>
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl font-medium tracking-tight group-hover:text-brand transition-colors duration-300">
-                Motion
+                Onboarding
               </h3>
               <p className="mt-2 text-sm text-white/40 max-w-[26ch] leading-relaxed">
-                Scroll storytelling and micro-interactions that convert.
+                The flows that turn a signup into a customer who stays.
               </p>
             </div>
           </div>

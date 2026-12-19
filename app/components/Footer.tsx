@@ -87,13 +87,11 @@ export function Footer({ onContactClick }: FooterProps) {
   ]
 
   const workLinks = [
-    { name: 'DeafTawk', href: '/case-studies/deaftawk' },
     { name: 'QuizWiz', href: '/case-studies/quizwiz' },
     { name: 'MWS', href: '/case-studies/stock' },
-    { name: 'Moodia', href: '/case-studies/moodia' },
     { name: 'Pencils Before Pixels', href: '/case-studies/pencils-before-pixels' },
     { name: 'DubDubai', href: '/case-studies/dubdubai' },
-    { name: 'Hourcess', href: '/case-studies/hourcess' },
+    { name: 'iCan Tutoring', href: 'https://www.icantutoring.co.uk/' },
   ];
 
   const statusRows: Array<{
@@ -245,13 +243,25 @@ export function Footer({ onContactClick }: FooterProps) {
             <ul className="space-y-2.5">
               {workLinks.map((link) => (
                 <li key={link.name}>
-                  <Link
-                    href={link.href}
-                    className="group inline-flex items-center gap-2 text-sm text-white/55 hover:text-white transition-colors"
-                  >
-                    <span className="w-3 h-px bg-brand/0 group-hover:bg-brand transition-colors" />
-                    {link.name}
-                  </Link>
+                  {link.href.startsWith('http') ? (
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-2 text-sm text-white/55 hover:text-white transition-colors"
+                    >
+                      <span className="w-3 h-px bg-brand/0 group-hover:bg-brand transition-colors" />
+                      {link.name}
+                    </a>
+                  ) : (
+                    <Link
+                      href={link.href}
+                      className="group inline-flex items-center gap-2 text-sm text-white/55 hover:text-white transition-colors"
+                    >
+                      <span className="w-3 h-px bg-brand/0 group-hover:bg-brand transition-colors" />
+                      {link.name}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

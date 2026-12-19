@@ -26,25 +26,12 @@ interface Project {
 
 const projects: Project[] = [
   {
-    id: 'deaftawk',
-    title: 'DeafTawk',
-    category: 'Accessibility',
-    year: "'24",
-    stat: '68K',
-    statLabel: 'users in production',
-    image: '/images/deaftawk.webp',
-    links: {
-      caseStudy: '/case-studies/deaftawk',
-      liveDemo: 'https://b2b.deaftawk.com/signup',
-    },
-  },
-  {
     id: 'quizwiz',
     title: 'QuizWiz',
     category: 'EdTech',
     year: "'25",
-    stat: '60K',
-    statLabel: 'visits per month',
+    stat: '17→54%',
+    statLabel: 'conversion · ~60K visits · 4.7★',
     image: '/quizwiz/cover.webp',
     links: {
       caseStudy: '/case-studies/quizwiz',
@@ -61,6 +48,19 @@ const projects: Project[] = [
     image: '/stock/cover.webp',
     links: {
       caseStudy: '/case-studies/stock',
+    },
+  },
+  {
+    id: 'pencils-before-pixels',
+    title: 'Pencils Before Pixels',
+    category: 'Advocacy',
+    year: "'26",
+    stat: 'Nominee',
+    statLabel: 'WD Awards',
+    image: '/pencils-before-pixels/cover.webp',
+    links: {
+      caseStudy: '/case-studies/pencils-before-pixels',
+      liveDemo: 'https://www.pencilsbeforepixels.org/',
     },
   },
 ];
@@ -255,11 +255,11 @@ export function FeaturedWork() {
                 </div>
 
                 <div className="p-5">
-                  <div className="flex items-center justify-between mb-3">
+                  <div className="flex items-start justify-between gap-3 mb-3">
                     <span className="font-mono text-[10px] text-white/30 tabular-nums">
                       {String(i + 1).padStart(2, '0')}
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-brand">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-brand text-right leading-relaxed">
                       {project.stat} {project.statLabel}
                     </span>
                   </div>
@@ -327,15 +327,15 @@ export function FeaturedWork() {
                       </span>
                     </div>
 
-                    <h3 className="fw-reveal text-[clamp(3rem,7vw,6.5rem)] font-medium tracking-tighter leading-[0.9] mb-6 whitespace-nowrap">
+                    <h3 className="fw-reveal text-[clamp(2.4rem,4.6vw,4.5rem)] font-medium tracking-tighter leading-[0.92] mb-6 max-w-[11ch]">
                       {project.title}
                     </h3>
 
-                    <div className="fw-reveal flex items-baseline gap-3 mb-10">
+                    <div className="fw-reveal flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-10 max-w-[28ch]">
                       <span className="text-3xl sm:text-4xl font-medium text-brand tracking-tight">
                         {project.stat}
                       </span>
-                      <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/40 leading-relaxed">
                         {project.statLabel}
                       </span>
                     </div>

@@ -10,8 +10,15 @@ export interface SiteContent {
 
 const defaults: SiteContent = {
   heroHeadline:
-    'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
+    'Founder-led design and development for startups and SaaS teams. Strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer.',
   faqItems: defaultFaqItems,
+}
+
+const STALE_COPY =
+  /\$1[,.]?000|\$3[,.]?000|\$1k|\$3k|\b1k package\b|\b3k package\b|deaftawk|moodia|hourcess|lockn|landing page design and development for startups|landing page design studio/i
+
+function isStaleCopy(value: string) {
+  return STALE_COPY.test(value)
 }
 
 async function fetchSiteContentFromDb(): Promise<SiteContent> {
@@ -21,15 +28,28 @@ async function fetchSiteContentFromDb(): Promise<SiteContent> {
     depth: 0,
   })
 
+  const cmsFaq =
+    settings.faqItems && settings.faqItems.length > 0
+      ? settings.faqItems.map((item: { question: string; answer: string }) => ({
+          question: item.question,
+          answer: item.answer,
+        }))
+      : null
+
+  const faqItems =
+    cmsFaq &&
+    !cmsFaq.some((item: { question: string; answer: string }) =>
+      isStaleCopy(`${item.question} ${item.answer}`)
+    )
+      ? cmsFaq
+      : defaults.faqItems
+
   return {
-    heroHeadline: settings.heroHeadline || defaults.heroHeadline,
-    faqItems:
-      settings.faqItems && settings.faqItems.length > 0
-        ? settings.faqItems.map((item: { question: string; answer: string }) => ({
-            question: item.question,
-            answer: item.answer,
-          }))
-        : defaults.faqItems,
+    heroHeadline:
+      settings.heroHeadline && !isStaleCopy(settings.heroHeadline)
+        ? settings.heroHeadline
+        : defaults.heroHeadline,
+    faqItems,
   }
 }
 

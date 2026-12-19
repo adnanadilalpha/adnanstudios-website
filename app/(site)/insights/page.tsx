@@ -6,13 +6,13 @@ import { siteUrl, socialShareImage } from '@/app/lib/site'
 import { Breadcrumbs } from '@/app/components/Breadcrumbs'
 
 export const metadata: Metadata = {
-  title: 'Landing Page Design Insights',
+  title: 'Product & Conversion Insights',
   description:
-    'Articles on landing page design cost, high-converting pages, SaaS landers, redesigns, and Figma to Next.js development from Adnan Studios.',
+    'Articles on product and conversion work, package pricing, SaaS pages, redesigns, and Figma to production from Adnan Studios.',
   openGraph: {
     title: 'Insights | Adnan Studios',
     description:
-      'Practical articles on landing page design, development, and conversion-focused UX.',
+      'Practical articles on product design, conversion UX, and Zero Handoff development.',
     url: `${siteUrl}/insights`,
     type: 'website',
     images: [socialShareImage],
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Insights | Adnan Studios',
     description:
-      'Practical articles on landing page design, development, and conversion-focused UX.',
+      'Practical articles on product design, conversion UX, and Zero Handoff development.',
     images: [socialShareImage.url],
   },
   alternates: {

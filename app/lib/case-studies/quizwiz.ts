@@ -5,7 +5,7 @@ export const quizwiz: CaseStudyData = {
   title: 'QuizWiz',
   subtitle: 'AI-Powered Quiz Generator',
   summary:
-    'For OneScreen’s QuizWiz product, Adnan Studios designed an AI quiz generator that turns text, a URL, or a PDF into an editable quiz educators can export to Google Forms or Classroom—now seeing about 60,000 monthly visits, 1,000+ active users, and a 4.7 rating.',
+    'For OneScreen’s QuizWiz product, Adnan Studios designed an AI quiz generator that turns text, a URL, or a PDF into an editable quiz educators can export to Google Forms or Classroom. Conversion rose from 17% to 54%, alongside about 60,000 monthly visits, 1,000+ active users, and a 4.7 rating.',
   glance: {
     client: 'OneScreen (QuizWiz)',
     industry: 'EdTech',
@@ -64,6 +64,7 @@ export const quizwiz: CaseStudyData = {
   ],
   results: [
     'QuizWiz turns text, a URL, or a PDF into an editable quiz that can export to Google Forms or Google Classroom.',
+    'QuizWiz conversion rose from 17% to 54%.',
     'QuizWiz receives about 60,000 monthly visits.',
     'QuizWiz holds a 4.7 star average rating.',
     'QuizWiz supports 1,000+ active users.',
@@ -93,7 +94,7 @@ export const quizwiz: CaseStudyData = {
     {
       question: 'What results are public?',
       answer:
-        'About 60,000 monthly visits, 1,000+ active users, a 4.7 average rating, and the text/URL/PDF to editable quiz workflow with Google export.',
+        'Conversion rose from 17% to 54%, alongside about 60,000 monthly visits, 1,000+ active users, a 4.7 average rating, and the text/URL/PDF to editable quiz workflow with Google export.',
     },
     {
       question: 'How long did the engagement take?',
@@ -101,7 +102,7 @@ export const quizwiz: CaseStudyData = {
         'The scoped design engagement for this case study ran for one month, focused on the ingest–edit–export loop.',
     },
   ],
-  relatedSlugs: ['deaftawk', 'pencils-before-pixels', 'moodia'],
+  relatedSlugs: ['stock', 'pencils-before-pixels', 'dubdubai'],
   relatedServices: [
     { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
     { label: 'Landing page design services', href: '/landing-page-design' },
@@ -112,7 +113,7 @@ export const quizwiz: CaseStudyData = {
   brandBg: '#0c1a2e',
   metaTitle: 'QuizWiz Case Study — AI Quiz Generator for Educators | Adnan Studios',
   metaDescription:
-    'Case study: QuizWiz AI quiz generator for OneScreen. Text, URL, or PDF to editable quizzes with Google Forms export—about 60K monthly visits and a 4.7 rating.',
+    'Case study: QuizWiz AI quiz generator for OneScreen. Conversion rose from 17% to 54%, with about 60K monthly visits and a 4.7 rating.',
   keywords: [
     'QuizWiz',
     'OneScreen',
@@ -124,8 +125,8 @@ export const quizwiz: CaseStudyData = {
   publishedAt: '2025-02-01',
   updatedAt: '2026-11-03',
   metrics: [
+    { value: '17→54%', label: 'Conversion' },
     { value: '60k+', label: 'Monthly visits' },
     { value: '4.7★', label: 'Average rating' },
-    { value: '1k+', label: 'Active users' },
   ],
 }

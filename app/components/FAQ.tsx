@@ -68,8 +68,8 @@ export function FAQ({ items = defaultFaqItems }: FAQProps) {
             </div>
             <h2 className="display-lg text-white lg:sticky lg:top-28">FAQ</h2>
             <p className="mt-4 text-sm text-white/45 max-w-[32ch] leading-relaxed lg:sticky lg:top-48">
-              Common questions about landing page design services, pricing, and
-              Zero Handoff development.
+              Common questions about product and conversion work, pricing, and
+              Zero Handoff.
             </p>
           </div>
 

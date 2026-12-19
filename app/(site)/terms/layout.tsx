@@ -4,12 +4,12 @@ import { siteUrl, socialShareImage } from '@/app/lib/site'
 export const metadata: Metadata = {
   title: 'Terms of Service',
   description:
-    'Terms of service for Adnan Studios landing page design and development engagements, website use, and intellectual property.',
+    'Terms of service for Adnan Studios product and conversion design engagements, website use, and intellectual property.',
   openGraph: {
     type: 'website',
     title: 'Terms of Service | Adnan Studios',
     description:
-      'Terms for Adnan Studios landing page design and development services.',
+      'Terms for Adnan Studios product and conversion design services.',
     url: `${siteUrl}/terms`,
     images: [socialShareImage],
   },

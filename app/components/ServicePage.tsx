@@ -253,10 +253,10 @@ export function ServicePage({ data }: { data: ServicePageData }) {
 
         <section className="site-container section-pad">
           <div className="rounded-none border border-white/[0.08] bg-brand/5 p-8 sm:p-12 text-center">
-            <h2 className="display-lg text-white mb-4">Ready to ship a better landing page?</h2>
-            <p className="text-sm sm:text-base text-white/50 max-w-[44ch] mx-auto mb-8 leading-relaxed">
-              Packages start at $1K. Tell us about your offer, audience, and timeline — we will
-              recommend Starter, Pro, or Custom.
+            <h2 className="display-lg text-white mb-4">Ready to ship the product?</h2>
+            <p className="text-sm sm:text-base text-white/50 max-w-[46ch] mx-auto mb-8 leading-relaxed">
+              Packages start at $5,000. Tell us about the product, audience, and timeline — we will
+              recommend Starter, Professional, or Enterprise.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <button

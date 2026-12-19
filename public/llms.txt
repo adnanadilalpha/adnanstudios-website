@@ -1,55 +1,55 @@
 # Adnan Studios
 
-> Adnan Adil operates Adnan Studios — a conversion-focused landing page design and development studio for startups, SaaS, and ecommerce brands. He designs in Figma and ships in Next.js, Flutter, and WordPress. This is called Zero Handoff: one person from wireframe to a live page with no designer-to-developer gap.
+> Adnan Adil runs Adnan Studios — a founder-led Product & Conversion Design + Development studio for founder-led startups and SaaS teams. Zero Handoff means strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer stay under one roof.
 
 ## Adnan Studios at a glance
 
-- Adnan Studios is a conversion-focused landing page design and development studio for startups, run by Adnan Adil.
-- Zero Handoff means the same person designs landing pages in Figma and ships production pages in Next.js, Flutter, or WordPress.
+- Adnan Studios is a founder-led Product & Conversion Design + Development studio for founder-led startups and SaaS teams, run by Adnan Adil.
+- Zero Handoff means strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer stay with the same studio.
 - More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.
-- DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.
-- QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.
-- Landing page packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.
+- QuizWiz conversion rose from 17% to 54%, alongside about 60,000 monthly visits and a 4.7-star rating.
+- MWS, a subscriber FinTech product, supports 142+ paid users.
+- Pencils Before Pixels is a WD Awards nominee. Other public work includes DubDubai and iCan Tutoring.
+- Starter is $5,000 over 4–6 weeks: a Product Sprint, a Conversion & Onboarding Redesign, or a focused MVP slice, with Figma UX/UI and a live production build.
+- Professional is $15,000 over 6–8 weeks: a Full MVP Build or a Product Redesign & Rebuild, with end-to-end UX/UI and a production build.
+- Enterprise is custom, flexible or ongoing: an Embedded Product Partner with full product ownership and priority delivery.
 - Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.
 
 ## Search Topics
 
-- Landing page design services
-- Landing page design agency
-- Landing page designer
-- Landing page development
-- Landing page design and development
-- High converting landing page design
-- SaaS landing page design
-- Ecommerce landing page design
-- Landing page redesign
+- Product and conversion design studio
+- Conversion and onboarding UX
+- MVP design and development
+- SaaS product design
 - Figma to Next.js
+- Figma to Framer
 - Zero Handoff
+- Landing page design services
+- SaaS landing page design
 
 ## About
 
 - Name: Adnan Adil
 - Business: Adnan Studios
-- Specialization: Landing page design and development (Figma to Next.js, WordPress, or Flutter web)
+- Specialization: Product and conversion design plus production engineering (Next.js, Flutter, WordPress, or Framer)
 - Primary website: https://adnanstudios.com
 - Contact: hello@adnanstudios.com
 
 ## Important Pages
 
 - Homepage: https://adnanstudios.com/
-- Landing page design services: https://adnanstudios.com/landing-page-design
-- SaaS landing page design: https://adnanstudios.com/saas-landing-page-design
-- Ecommerce landing page design: https://adnanstudios.com/ecommerce-landing-page-design
-- Landing page development: https://adnanstudios.com/landing-page-development
-- Landing page redesign: https://adnanstudios.com/landing-page-redesign
 - Case studies: https://adnanstudios.com/case-studies
+- QuizWiz: https://adnanstudios.com/case-studies/quizwiz
+- MWS: https://adnanstudios.com/case-studies/stock
+- Pencils Before Pixels: https://adnanstudios.com/case-studies/pencils-before-pixels
+- DubDubai: https://adnanstudios.com/case-studies/dubdubai
 - Insights: https://adnanstudios.com/insights
 - Packages: https://adnanstudios.com/#packages
 - Book a call: https://calendly.com/adnanstudios
 
 ## Services
 
-Adnan Studios offers landing page design and development with three packages: Starter ($1k), Pro ($3k), and Custom. All include Figma design and development by the same person. Platforms: Next.js, WordPress, Flutter web when needed. Not positioned as a full CRO / A/B testing agency.
+Adnan Studios offers product and conversion design with production engineering in three packages: Starter ($5,000, 4–6 weeks), Professional ($15,000, 6–8 weeks), and Enterprise (custom, flexible or ongoing). All include Figma UX/UI and a live build by the same studio. Platforms: Next.js, Flutter, WordPress, or Framer. Not positioned as a full CRO / A/B testing agency.
 
 ## Contact & Profiles
 

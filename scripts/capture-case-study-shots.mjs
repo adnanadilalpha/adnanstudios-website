@@ -14,11 +14,6 @@ const publicDir = path.join(root, 'public')
 
 const targets = [
   {
-    slug: 'hourcess',
-    url: 'https://hourcess.vercel.app',
-    brandBg: '#120a1f',
-  },
-  {
     slug: 'pencils-before-pixels',
     url: 'https://www.pencilsbeforepixels.org/',
     brandBg: '#1a1510',
@@ -191,8 +186,6 @@ async function processTarget(browser, target) {
 }
 
 async function main() {
-  await writePlaceholder('moodia', '#0b1f1a', 'Moodia')
-
   const browser = await chromium.launch({ headless: true })
   for (const target of targets) {
     await processTarget(browser, target)

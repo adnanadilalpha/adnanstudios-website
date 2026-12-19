@@ -1,23 +1,23 @@
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://adnanstudios.com'
 
-export const deliveryStack = 'Next.js, Flutter, and WordPress'
-export const deliveryStackOr = 'Next.js, Flutter, or WordPress'
+export const deliveryStack = 'Next.js, Flutter, WordPress, and Framer'
+export const deliveryStackOr = 'Next.js, Flutter, WordPress, or Framer'
 
 /** Shared social preview image — include on every page metadata openGraph/twitter. */
 export const socialShareImage = {
   url: '/opengraph-image',
   width: 1200,
   height: 630,
-  alt: 'Adnan Studios — landing page design and development studio',
+  alt: 'Adnan Studios — product and conversion design and development studio',
 } as const
 
 
 export const siteConfig = {
   name: 'Adnan Studios',
   owner: 'Adnan Adil',
-  title: 'Landing Page Design Studio | Adnan Studios',
+  title: 'Product & Conversion Studio | Adnan Studios',
   description:
-    'Landing page design services for startups and SaaS. Conversion-focused Figma UX plus a live Next.js or WordPress build — packages from $1K.',
+    'Founder-led Product & Conversion Design + Development studio for startups and SaaS. Strategy, UX/UI, and production engineering under one roof. From $5,000.',
   gaId: 'G-Q8QVJBXH5Z',
   /** Microsoft Clarity project ID (Settings → Overview). Empty disables Clarity. */
   clarityId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || '',
@@ -37,13 +37,13 @@ export const siteConfig = {
   },
 } as const
 
-/** Plain-language facts for AI crawlers and the homepage glance block. */
+/** Plain-language facts for the homepage glance block and llms.txt. */
 export const studioAtAGlance = [
   {
-    text: 'Adnan Studios is a conversion-focused landing page design and development studio for startups, run by Adnan Adil.',
+    text: 'Adnan Studios is a founder-led Product & Conversion Design + Development studio for founder-led startups and SaaS teams, run by Adnan Adil.',
   },
   {
-    text: 'Zero Handoff means the same person designs landing pages in Figma and ships production pages in Next.js, Flutter, or WordPress.',
+    text: 'Zero Handoff means strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer stay with the same studio.',
   },
   {
     text: 'More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.',
@@ -51,33 +51,30 @@ export const studioAtAGlance = [
     linkLabel: 'Upwork profile',
   },
   {
-    text: 'DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.',
-    href: '/case-studies/deaftawk',
-    linkLabel: 'DeafTawk case study',
-  },
-  {
-    text: 'QuizWiz receives about 60,000 monthly visits and holds a 4.7-star review rating.',
+    text: 'QuizWiz conversion rose from 17% to 54%, alongside about 60,000 monthly visits and a 4.7-star rating.',
     href: '/case-studies/quizwiz',
     linkLabel: 'QuizWiz case study',
   },
   {
-    text: 'Landing page packages start at $1,000 for Starter and $3,000 for Pro. Custom engagements are scoped per project.',
+    text: 'MWS, a subscriber FinTech product, supports 142+ paid users.',
+    href: '/case-studies/stock',
+    linkLabel: 'MWS case study',
+  },
+  {
+    text: 'Starter is $5,000 over 4–6 weeks. Professional is $15,000 over 6–8 weeks. Enterprise is custom, scoped as an embedded product partner.',
     href: '/#packages',
     linkLabel: 'View packages',
   },
   {
-    text: 'Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner.',
-    href: 'https://wdawards.com/',
-    linkLabel: 'WD Awards',
+    text: 'Adnan is a multiple WD Awards nominee and an official Orpetron web design award judge, and an official Hostinger Partner. Pencils Before Pixels, a studio project, is a WD Awards nominee.',
+    href: '/case-studies/pencils-before-pixels',
+    linkLabel: 'Pencils Before Pixels',
   },
 ] as const
 
 export const caseStudySlugs = [
-  'deaftawk',
   'quizwiz',
   'stock',
-  'moodia',
   'pencils-before-pixels',
   'dubdubai',
-  'hourcess',
 ] as const

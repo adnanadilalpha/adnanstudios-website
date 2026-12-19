@@ -5,7 +5,7 @@ export const landingPageDevelopment: ServicePageData = {
   title: 'Landing Page Development',
   metaTitle: 'Landing Page Development | Adnan Studios',
   metaDescription:
-    'Landing page development from Figma to a live website. Next.js or WordPress builds by the same person who designed the page — Zero Handoff at Adnan Studios.',
+    'Landing page development from Figma to a live build. Next.js, WordPress, Flutter, or Framer — Zero Handoff at Adnan Studios, a product and conversion studio.',
   keywords: [
     'landing page development',
     'landing page developer',
@@ -27,7 +27,7 @@ export const landingPageDevelopment: ServicePageData = {
     },
     {
       title: 'Next.js or WordPress',
-      body: 'Choose the stack that fits your hosting and editing model. Flutter web when the page is part of a product shell.',
+      body: 'Next.js, Flutter, WordPress, or Framer — the stack that fits the product, hosting, and editing model.',
     },
     {
       title: 'Forms & integrations',
@@ -64,22 +64,23 @@ export const landingPageDevelopment: ServicePageData = {
       href: '/case-studies/pencils-before-pixels',
     },
     {
-      title: 'Moodia',
-      industry: 'Flutter web',
-      body: 'Figma-to-Flutter web product surfaces shipped to beta in six weeks.',
-      href: '/case-studies/moodia',
+      title: 'QuizWiz',
+      industry: 'Product UI',
+      body: 'Conversion rose from 17% to 54%, alongside about 60K monthly visits and a 4.7 rating.',
+      href: '/case-studies/quizwiz',
     },
     {
-      title: 'Hourcess',
-      industry: 'Product + web',
-      body: 'Studio-owned product with live web marketing experience.',
-      href: '/case-studies/hourcess',
+      title: 'MWS',
+      industry: 'FinTech product',
+      body: 'Subscriber product designed and implemented for 142+ paid users.',
+      href: '/case-studies/stock',
     },
   ],
   capabilities: [
     'Figma → Next.js',
     'Figma → WordPress',
-    'Figma → Flutter web',
+    'Figma → Flutter',
+    'Figma → Framer',
     'Form and CRM hooks',
     'Performance and accessibility QA',
   ],
@@ -87,7 +88,7 @@ export const landingPageDevelopment: ServicePageData = {
     {
       question: 'Do you offer Figma to Webflow?',
       answer:
-        'Primary delivery is Next.js and WordPress (plus Flutter web when needed). Webflow is not a default stack here — ask on the brief if you require it specifically.',
+        'Primary delivery is Next.js, Flutter, WordPress, or Framer. Webflow is not a default stack here — ask on the brief if you require it specifically.',
     },
     {
       question: 'Can you develop a page designed by someone else?',
@@ -97,7 +98,7 @@ export const landingPageDevelopment: ServicePageData = {
     {
       question: 'How long does landing page development take?',
       answer:
-        'A focused landing page often ships in 2–4 weeks depending on content readiness, integrations, and revision rounds.',
+        'A focused build usually ships inside a 4–6 week Starter engagement. A full MVP or rebuild runs 6–8 weeks on Professional. Enterprise timelines are scoped with the product.',
     },
   ],
   relatedServices: [

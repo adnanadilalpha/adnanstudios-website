@@ -118,7 +118,7 @@ export function getAdminNotificationEmailHTML({
                     <p style="margin: 0 0 16px 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Name</span><br /><strong>${name}</strong></p>
                     <p style="margin: 0 0 16px 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Email</span><br /><a href="mailto:${email}" style="color: #34A983; text-decoration: none;">${email}</a></p>
                     <p style="margin: 0 0 16px 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Project type</span><br /><strong>${projectType}</strong></p>
-                    <p style="margin: 0 0 16px 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Budget</span><br /><strong>$${budget}</strong></p>
+                    <p style="margin: 0 0 16px 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Budget</span><br /><strong>${budget === 'custom' ? 'Custom' : `$${budget}`}</strong></p>
                     <p style="margin: 0;"><span style="color: #718096; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;">Details</span><br />${details}</p>
                   </td></tr>
                 </table>

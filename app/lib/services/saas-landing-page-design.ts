@@ -39,7 +39,7 @@ export const saasLandingPageDesign: ServicePageData = {
     },
     {
       title: 'Responsive Figma + build',
-      body: 'Desktop and mobile design, then production implementation in Next.js or WordPress.',
+      body: 'Desktop and mobile design, then production implementation in Next.js, WordPress, or Framer.',
     },
   ],
   process: [
@@ -60,7 +60,7 @@ export const saasLandingPageDesign: ServicePageData = {
     {
       title: 'QuizWiz',
       industry: 'EdTech SaaS',
-      body: 'AI quiz product surfaces supporting ~60K monthly visits and a 4.7 rating.',
+      body: 'Conversion rose from 17% to 54%, alongside about 60K monthly visits and a 4.7 rating.',
       href: '/case-studies/quizwiz',
     },
     {
@@ -70,10 +70,10 @@ export const saasLandingPageDesign: ServicePageData = {
       href: '/case-studies/stock',
     },
     {
-      title: 'DeafTawk',
-      industry: 'B2B accessibility platform',
-      body: 'Enterprise accessibility product design for a platform serving 68K+ users.',
-      href: '/case-studies/deaftawk',
+      title: 'Pencils Before Pixels',
+      industry: 'Conversion site',
+      body: 'Research-led site designed and shipped end to end — later a WD Awards nominee.',
+      href: '/case-studies/pencils-before-pixels',
     },
   ],
   capabilities: [
@@ -97,7 +97,7 @@ export const saasLandingPageDesign: ServicePageData = {
     {
       question: 'Can you build the page after Figma?',
       answer:
-        'Yes. Implementation in Next.js or WordPress is part of the offer — same person from design to live URL.',
+        'Yes. Implementation in Next.js, WordPress, Flutter, or Framer is part of the offer — the same studio from design to live URL.',
     },
   ],
   relatedServices: [

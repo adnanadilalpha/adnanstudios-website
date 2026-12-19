@@ -42,15 +42,15 @@ export const staticInsightPosts: StaticInsightPost[] = [
     slug: 'how-much-does-landing-page-design-cost',
     title: 'How Much Does Landing Page Design Cost?',
     description:
-      'A practical breakdown of landing page design pricing — what $1K vs $3K packages usually include, and what drives custom quotes.',
+      'A practical breakdown of product and conversion pricing — what the $5,000 and $15,000 packages include, and when Enterprise is custom.',
     publishedAt: '2026-12-01T00:00:00.000Z',
     updatedAt: '2026-12-10T00:00:00.000Z',
     ctaHref: '/landing-page-design',
     ctaLabel: 'See landing page design services →',
     paragraphs: [
-      'Landing page design cost depends on scope: how many sections, whether you need research and copy help, and whether development is included.',
-      'At Adnan Studios, Starter packages begin at $1,000 for a landing page or small MVP slice (about six screens) with design and build. Pro at $3,000 covers a larger product MVP with post-launch support. Custom work is quoted when the offer, integrations, or content system go beyond those bounds.',
-      'Design-only quotes look cheaper until someone else has to interpret the Figma file. Zero Handoff pricing includes the live Next.js or WordPress page so you are not paying twice for the same intent.',
+      'Design and development cost depends on scope: a focused sprint, a full product rebuild, or an ongoing embedded partnership.',
+      'At Adnan Studios, Starter is $5,000 over 4–6 weeks: a Product Sprint, a Conversion & Onboarding Redesign, or a focused MVP slice, with Figma UX/UI and a live production build. Professional is $15,000 over 6–8 weeks: a Full MVP Build or a Product Redesign & Rebuild, end to end. Enterprise is custom — an embedded product partner on a flexible or ongoing timeline.',
+      'Design-only quotes look cheaper until someone else has to interpret the Figma file. Zero Handoff pricing includes the live build in Next.js, Flutter, WordPress, or Framer so you are not paying twice for the same intent.',
       'Ask any studio what is excluded: copywriting ownership, CMS setup, analytics events, revisions, and hosting. Those line items are where “cheap” landing pages get expensive.',
     ],
   }),
@@ -149,7 +149,7 @@ export const staticInsightPosts: StaticInsightPost[] = [
       'Shopify merchants often ask for a “better landing page” when ads send traffic to a generic collection template. The fix is usually a dedicated campaign or product page with one story.',
       'What matters: product-first hierarchy, benefit copy near the buy action, mobile speed, and reassurance around shipping and returns.',
       'Theme tweaks alone rarely fix weak positioning. If the offer is muddy, no app stack will save conversion.',
-      'Adnan Studios designs ecommerce and campaign landing pages and implements them in Next.js or WordPress. Shopify theme or app work is only included when explicitly scoped.',
+      'Adnan Studios designs ecommerce and campaign landing pages and implements them in Next.js, WordPress, or Framer. Shopify theme or app work is only included when explicitly scoped.',
     ],
   }),
   article({
