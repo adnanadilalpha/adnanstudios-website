@@ -20,11 +20,13 @@ interface HeroProps {
 }
 
 const clients = [
+  'DeafTawk',
   'QuizWiz',
-  'MWS',
   'Pencils Before Pixels',
   'DubDubai',
+  'Hourcess',
   'iCan Tutoring',
+  'MWS',
 ];
 
 const hudTags = [

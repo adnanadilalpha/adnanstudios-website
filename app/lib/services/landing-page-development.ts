@@ -70,10 +70,10 @@ export const landingPageDevelopment: ServicePageData = {
       href: '/case-studies/quizwiz',
     },
     {
-      title: 'MWS',
-      industry: 'FinTech product',
-      body: 'Subscriber product designed and implemented for 142+ paid users.',
-      href: '/case-studies/stock',
+      title: 'Hourcess',
+      industry: 'Product + web',
+      body: 'Studio-owned iOS product with a live web marketing experience.',
+      href: '/case-studies/hourcess',
     },
   ],
   capabilities: [

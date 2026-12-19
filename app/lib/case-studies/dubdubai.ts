@@ -94,7 +94,7 @@ export const dubdubai: CaseStudyData = {
       answer: 'https://www.dubdubai.com',
     },
   ],
-  relatedSlugs: ['quizwiz', 'stock', 'pencils-before-pixels'],
+  relatedSlugs: ['stock', 'hourcess', 'quizwiz'],
   relatedServices: [
     { label: 'Ecommerce landing page design', href: '/ecommerce-landing-page-design' },
     { label: 'Landing page design services', href: '/landing-page-design' },

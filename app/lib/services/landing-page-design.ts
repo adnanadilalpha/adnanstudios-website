@@ -80,10 +80,10 @@ export const landingPageDesign: ServicePageData = {
       href: '/case-studies/quizwiz',
     },
     {
-      title: 'MWS',
-      industry: 'FinTech product',
-      body: 'Subscriber product experience now supporting 142+ paid users.',
-      href: '/case-studies/stock',
+      title: 'Hourcess',
+      industry: 'Product waitlist',
+      body: 'Studio-built anti-scroll iOS product with a live marketing and waitlist experience.',
+      href: '/case-studies/hourcess',
     },
   ],
   capabilities: [

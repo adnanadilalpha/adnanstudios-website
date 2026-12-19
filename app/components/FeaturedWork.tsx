@@ -26,6 +26,19 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: 'deaftawk',
+    title: 'DeafTawk',
+    category: 'Accessibility',
+    year: "'24",
+    stat: '68K',
+    statLabel: 'users in production',
+    image: '/images/deaftawk.webp',
+    links: {
+      caseStudy: '/case-studies/deaftawk',
+      liveDemo: 'https://b2b.deaftawk.com/signup',
+    },
+  },
+  {
     id: 'quizwiz',
     title: 'QuizWiz',
     category: 'EdTech',

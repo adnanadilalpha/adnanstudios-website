@@ -70,10 +70,10 @@ export const saasLandingPageDesign: ServicePageData = {
       href: '/case-studies/stock',
     },
     {
-      title: 'Pencils Before Pixels',
-      industry: 'Conversion site',
-      body: 'Research-led site designed and shipped end to end — later a WD Awards nominee.',
-      href: '/case-studies/pencils-before-pixels',
+      title: 'DeafTawk',
+      industry: 'B2B accessibility platform',
+      body: 'Enterprise accessibility product design for a platform serving 68K+ users.',
+      href: '/case-studies/deaftawk',
     },
   ],
   capabilities: [

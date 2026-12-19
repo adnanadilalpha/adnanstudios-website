@@ -1,8 +1,10 @@
 import type { CaseStudyData } from './types'
+import { deaftawk } from './deaftawk'
 import { quizwiz } from './quizwiz'
 import { stock } from './stock'
 import { pencilsBeforePixels } from './pencils-before-pixels'
 import { dubdubai } from './dubdubai'
+import { hourcess } from './hourcess'
 
 export type { CaseStudyData } from './types'
 export type {
@@ -14,17 +16,21 @@ export type {
 } from './types'
 
 export const caseStudies: Record<string, CaseStudyData> = {
+  deaftawk,
   quizwiz,
   stock,
   'pencils-before-pixels': pencilsBeforePixels,
   dubdubai,
+  hourcess,
 }
 
 export const caseStudyList: CaseStudyData[] = [
+  deaftawk,
   quizwiz,
   stock,
   pencilsBeforePixels,
   dubdubai,
+  hourcess,
 ]
 
 export function getCaseStudy(slug: string): CaseStudyData | undefined {

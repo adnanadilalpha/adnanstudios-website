@@ -87,10 +87,12 @@ export function Footer({ onContactClick }: FooterProps) {
   ]
 
   const workLinks = [
+    { name: 'DeafTawk', href: '/case-studies/deaftawk' },
     { name: 'QuizWiz', href: '/case-studies/quizwiz' },
     { name: 'MWS', href: '/case-studies/stock' },
     { name: 'Pencils Before Pixels', href: '/case-studies/pencils-before-pixels' },
     { name: 'DubDubai', href: '/case-studies/dubdubai' },
+    { name: 'Hourcess', href: '/case-studies/hourcess' },
     { name: 'iCan Tutoring', href: 'https://www.icantutoring.co.uk/' },
   ];
 

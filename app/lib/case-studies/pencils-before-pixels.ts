@@ -95,7 +95,7 @@ export const pencilsBeforePixels: CaseStudyData = {
       answer: 'https://www.pencilsbeforepixels.org/',
     },
   ],
-  relatedSlugs: ['quizwiz', 'stock', 'dubdubai'],
+  relatedSlugs: ['quizwiz', 'deaftawk', 'hourcess'],
   relatedServices: [
     { label: 'Landing page design services', href: '/landing-page-design' },
     { label: 'Landing page development', href: '/landing-page-development' },

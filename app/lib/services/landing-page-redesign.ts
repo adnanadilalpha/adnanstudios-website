@@ -64,10 +64,10 @@ export const landingPageRedesign: ServicePageData = {
       href: '/case-studies/quizwiz',
     },
     {
-      title: 'MWS',
-      industry: 'FinTech product',
-      body: 'Subscriber product rebuilt around a clear access boundary, now at 142+ paid users.',
-      href: '/case-studies/stock',
+      title: 'DeafTawk',
+      industry: 'Enterprise product',
+      body: 'Clarified a complex accessibility product into usable flows for 68K+ users.',
+      href: '/case-studies/deaftawk',
     },
     {
       title: 'Pencils Before Pixels',

@@ -14,6 +14,11 @@ const publicDir = path.join(root, 'public')
 
 const targets = [
   {
+    slug: 'hourcess',
+    url: 'https://hourcess.vercel.app',
+    brandBg: '#120a1f',
+  },
+  {
     slug: 'pencils-before-pixels',
     url: 'https://www.pencilsbeforepixels.org/',
     brandBg: '#1a1510',
