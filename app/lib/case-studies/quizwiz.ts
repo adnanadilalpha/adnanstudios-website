@@ -102,7 +102,7 @@ export const quizwiz: CaseStudyData = {
         'The scoped design engagement for this case study ran for one month, focused on the ingest–edit–export loop.',
     },
   ],
-  relatedSlugs: ['stock', 'pencils-before-pixels', 'dubdubai'],
+  relatedSlugs: ['deaftawk', 'pencils-before-pixels', 'stock'],
   relatedServices: [
     { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
     { label: 'Landing page design services', href: '/landing-page-design' },

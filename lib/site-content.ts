@@ -15,7 +15,7 @@ const defaults: SiteContent = {
 }
 
 const STALE_COPY =
-  /\$1[,.]?000|\$3[,.]?000|\$1k|\$3k|\b1k package\b|\b3k package\b|deaftawk|moodia|hourcess|lockn|landing page design and development for startups|landing page design studio/i
+  /\$1[,.]?000|\$3[,.]?000|\$1k|\$3k|\b1k package\b|\b3k package\b|moodia|lockn|landing page design and development for startups|landing page design studio/i
 
 function isStaleCopy(value: string) {
   return STALE_COPY.test(value)

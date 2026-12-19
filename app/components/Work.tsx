@@ -14,6 +14,15 @@ interface WorkProps {
 
 const workData = [
   {
+    id: 'hourcess',
+    title: 'Hourcess',
+    category: 'iOS',
+    year: "'26",
+    image: '/hourcess/cover.webp',
+    caseStudy: '/case-studies/hourcess',
+    liveUrl: 'https://hourcess.vercel.app',
+  },
+  {
     id: 'dubdubai',
     title: 'DubDubai',
     category: 'Marketplace',

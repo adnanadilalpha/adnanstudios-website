@@ -3,6 +3,25 @@ export const deepDives: Record<
   string,
   Array<{ heading: string; body: string }>
 > = {
+  deaftawk: [
+    {
+      heading: 'Why enterprise accessibility is a product problem',
+      body: `Accessibility products often stall when the experience is treated as a compliance checkbox rather than an operational system. DeafTawk’s users do not get a second chance at a moment of need: if an interpreter cannot be reached quickly, trust collapses for the person requesting help and for the institution that promised coverage. That is why connection latency and status clarity were not cosmetic UX issues—they were the product.
+
+Enterprise buyers also evaluate tools differently from consumer users. They ask who is online, which languages are covered, how failures are handled, and whether usage can be reported. Designing only for the video session would have left DeafTawk unable to sell into telecom, government, and retail programs that require proof of reliability. The redesign therefore treated the session and the enterprise dashboard as one system with two audiences sharing a single performance promise.`,
+    },
+    {
+      heading: 'Designing for trust under time pressure',
+      body: `When wait times previously stretched toward an hour, every ambiguous screen made the wait feel longer. The design response was to reduce uncertainty: show what is happening, what happens next, and when the user should expect a human interpreter. Those patterns sound simple, but they require careful empty states, loading language, and failure recovery so the product never looks abandoned mid-request.
+
+Zero Handoff mattered because those states are easy to lose in translation. A separate engineering team receiving static mocks often ships a happy path and improvises the rest. Keeping design ownership through production detail meant the edge cases that protect trust were specified and implemented with the same intent as the primary flow.`,
+    },
+    {
+      heading: 'What “shipped” meant for this engagement',
+      body: `Shipping here meant a coherent product experience that could support institutional rollout—not a single marketing page. Rollout support and dashboard surfaces were part of making DeafTawk feel like infrastructure. Public outcomes include serving 68,000+ users, working with 3,200+ interpreters, reporting US$1.5M FY23 revenue, about 25% month-on-month growth, and cutting interpreter wait time from about 60 minutes to under 30 seconds.`,
+    },
+  ],
+
   quizwiz: [
     {
       heading: 'Teachers do not need another AI demo',
@@ -73,4 +92,23 @@ The engagement focused on making listing and discovery feel reliable on mobile w
       body: `Adnan Studios contributed product design for marketplace UX/UI—listing creation, category browsing, discovery filters, and trust surfaces—under a Zero Handoff approach. The result is a clearer path for UAE buyers and sellers across cars, property, jobs, and general classifieds.`,
     },
   ],
+  hourcess: [
+    {
+      heading: 'A studio product, not a client slide',
+      body: `Hourcess is Adnan Studios’ own anti-scroll iOS app. Presenting it as a studio-built product is intentional: it shows end-to-end ownership from product thesis to App Store listing and waitlist site. The idea differs from typical blockers—pause and choose an alternative instead of only restricting apps.
+
+Building in public shaped the process. Beta recruitment through the waitlist site invited people who would actually use the app. App Store screenshots became part of the product story, not a disconnected marketing chore.`,
+    },
+    {
+      heading: 'What is live today',
+      body: `Hourcess is live on the App Store under developer Adnan Adil (app id 6805960292), and the waitlist/marketing site is live at https://hourcess.vercel.app. The stack is Figma for product UI, SwiftUI for iOS, and Next.js on Vercel for the waitlist site.
+
+That split gives buyers evaluating Adnan Studios a clear mobile product narrative: thesis, design, implementation, and distribution owned by one person.`,
+    },
+    {
+      heading: 'Zero Handoff as founder-builder practice',
+      body: `On client work, Zero Handoff means one studio owns Figma through production. On Hourcess, it means the founder-designer-developer loop is unbroken. Decisions about reflection UX, streak motivation, and App Store presentation were made by the same person who implemented them in SwiftUI. The case study exists to show that loop in public.`,
+    },
+  ],
+
 }

@@ -7,9 +7,10 @@
 - Adnan Studios is a founder-led Product & Conversion Design + Development studio for founder-led startups and SaaS teams, run by Adnan Adil.
 - Zero Handoff means strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer stay with the same studio.
 - More than 50 projects have been delivered with a 100% Upwork job success score and Top Rated status.
+- DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.
 - QuizWiz conversion rose from 17% to 54%, alongside about 60,000 monthly visits and a 4.7-star rating.
 - MWS, a subscriber FinTech product, supports 142+ paid users.
-- Pencils Before Pixels is a WD Awards nominee. Other public work includes DubDubai and iCan Tutoring.
+- Pencils Before Pixels is a WD Awards nominee. Other public work includes Hourcess, DubDubai, and iCan Tutoring.
 - Starter is $5,000 over 4–6 weeks: a Product Sprint, a Conversion & Onboarding Redesign, or a focused MVP slice, with Figma UX/UI and a live production build.
 - Professional is $15,000 over 6–8 weeks: a Full MVP Build or a Product Redesign & Rebuild, with end-to-end UX/UI and a production build.
 - Enterprise is custom, flexible or ongoing: an Embedded Product Partner with full product ownership and priority delivery.
@@ -39,10 +40,12 @@
 
 - Homepage: https://adnanstudios.com/
 - Case studies: https://adnanstudios.com/case-studies
+- DeafTawk: https://adnanstudios.com/case-studies/deaftawk
 - QuizWiz: https://adnanstudios.com/case-studies/quizwiz
 - MWS: https://adnanstudios.com/case-studies/stock
 - Pencils Before Pixels: https://adnanstudios.com/case-studies/pencils-before-pixels
 - DubDubai: https://adnanstudios.com/case-studies/dubdubai
+- Hourcess: https://adnanstudios.com/case-studies/hourcess
 - Insights: https://adnanstudios.com/insights
 - Packages: https://adnanstudios.com/#packages
 - Book a call: https://calendly.com/adnanstudios

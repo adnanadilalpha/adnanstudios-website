@@ -11,7 +11,7 @@ import { siteUrl, socialShareImage } from '@/app/lib/site'
 export const metadata: Metadata = {
   title: 'Product & Conversion Case Studies',
   description:
-    'Case studies from Adnan Studios: QuizWiz, MWS, Pencils Before Pixels, and DubDubai. Product and conversion work designed and shipped under one roof.',
+    'Case studies from Adnan Studios: DeafTawk, QuizWiz, MWS, Pencils Before Pixels, DubDubai, and Hourcess. Product and conversion work designed and shipped under one roof.',
   openGraph: {
     title: 'Product & Conversion Case Studies | Adnan Studios',
     description:

@@ -51,6 +51,11 @@ export const studioAtAGlance = [
     linkLabel: 'Upwork profile',
   },
   {
+    text: 'DeafTawk now serves over 68,000 users and 3,200 interpreters, cutting interpreter wait time from about 60 minutes to under 30 seconds.',
+    href: '/case-studies/deaftawk',
+    linkLabel: 'DeafTawk case study',
+  },
+  {
     text: 'QuizWiz conversion rose from 17% to 54%, alongside about 60,000 monthly visits and a 4.7-star rating.',
     href: '/case-studies/quizwiz',
     linkLabel: 'QuizWiz case study',
@@ -73,8 +78,10 @@ export const studioAtAGlance = [
 ] as const
 
 export const caseStudySlugs = [
+  'deaftawk',
   'quizwiz',
   'stock',
   'pencils-before-pixels',
   'dubdubai',
+  'hourcess',
 ] as const

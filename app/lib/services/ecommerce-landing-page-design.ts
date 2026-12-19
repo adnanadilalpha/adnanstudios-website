@@ -70,10 +70,10 @@ export const ecommerceLandingPageDesign: ServicePageData = {
       href: '/case-studies/pencils-before-pixels',
     },
     {
-      title: 'QuizWiz',
-      industry: 'Product conversion',
-      body: 'Conversion rose from 17% to 54%, with about 60K monthly visits and a 4.7 rating.',
-      href: '/case-studies/quizwiz',
+      title: 'Hourcess',
+      industry: 'Product launch',
+      body: 'Product marketing experience for a studio-built iOS app, with a waitlist and App Store path.',
+      href: '/case-studies/hourcess',
     },
   ],
   capabilities: [

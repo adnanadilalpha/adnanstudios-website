@@ -14,9 +14,7 @@ const nextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
-      { source: '/case-studies/deaftawk', destination: '/case-studies', permanent: true },
       { source: '/case-studies/moodia', destination: '/case-studies', permanent: true },
-      { source: '/case-studies/hourcess', destination: '/case-studies', permanent: true },
     ]
   },
   async headers() {
