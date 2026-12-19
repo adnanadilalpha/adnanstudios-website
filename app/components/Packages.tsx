@@ -19,47 +19,57 @@ export const packageTiers = [
   {
     id: 'starter' as const,
     name: 'Starter',
-    price: '$1K',
-    weeks: '2–4 wk',
-    scope: 35,
-    specs: ['Landing page or MVP slice', 'Up to 6 screens', 'Design + live build'],
+    price: '$5,000',
+    weeks: '4–6 weeks',
+    scope: 40,
+    specs: [
+      'Product sprint',
+      'Conversion & onboarding redesign',
+      'Focused MVP slice',
+      'Figma UX/UI + live build',
+    ],
     highlight: false,
     prefill: {
-      budget: '1k',
-      projectType: 'web',
+      budget: '5,000',
+      projectType: 'saas',
       details:
-        "I'm interested in the Starter package ($1K) — landing page or small MVP slice, design + build, roughly 2–4 weeks.",
+        "I'm interested in the Starter package ($5,000, 4–6 weeks) — a Product Sprint, Conversion & Onboarding Redesign, or focused MVP slice, with Figma UX/UI and a live production build.",
     } satisfies ContactPrefill,
   },
   {
     id: 'professional' as const,
-    name: 'Pro',
-    price: '$3K',
-    weeks: '4–6 wk',
-    scope: 85,
-    specs: ['Product MVP', 'Up to 15 screens', 'UX/UI + web build'],
+    name: 'Professional',
+    price: '$15,000',
+    weeks: '6–8 weeks',
+    scope: 80,
+    specs: [
+      'Full MVP build',
+      'Product redesign & rebuild',
+      'End-to-end UX/UI',
+      'Production build',
+    ],
     highlight: true,
     badge: 'Most shipped',
     prefill: {
-      budget: '3k',
+      budget: '15,000',
       projectType: 'saas',
       details:
-        "I'm interested in the Pro package ($3K) — product MVP, design + build, up to ~15 screens, roughly 4–6 weeks with post-launch support.",
+        "I'm interested in the Professional package ($15,000, 6–8 weeks) — a Full MVP Build or Product Redesign & Rebuild, with end-to-end UX/UI and a production build.",
     } satisfies ContactPrefill,
   },
   {
     id: 'enterprise' as const,
-    name: 'Custom',
+    name: 'Enterprise',
     price: 'Custom',
-    weeks: 'Flexible',
+    weeks: 'Flexible / ongoing',
     scope: 100,
-    specs: ['Full product', 'Ongoing', 'Priority'],
+    specs: ['Embedded product partner', 'Full product ownership', 'Priority delivery'],
     highlight: false,
     prefill: {
       budget: 'custom',
       projectType: 'saas',
       details:
-        "I'm interested in a custom engagement — full product scope, ongoing work, or something outside the $1K / $3K packages. Happy to share more on a call.",
+        "I'm interested in the Enterprise engagement — an Embedded Product Partner with full product ownership and priority delivery, on a flexible or ongoing timeline.",
     } satisfies ContactPrefill,
   },
 ];
@@ -134,9 +144,9 @@ export function Packages({ onContactClick }: PackagesProps) {
               </span>
             </div>
             <h2 className="display-lg text-white">Packages</h2>
-            <p className="mt-3 text-sm text-white/45 max-w-[40ch] leading-relaxed">
-              Landing page design and development included. Start from $1K —
-              book a call to pick the right scope.
+            <p className="mt-3 text-sm text-white/45 max-w-[42ch] leading-relaxed">
+              Strategy, UX/UI, and a live build under one roof. Starter is
+              $5,000. Professional is $15,000. Enterprise is scoped with you.
             </p>
           </div>
           <p className="text-sm text-white/30 uppercase tracking-[0.2em] font-mono">
@@ -174,7 +184,7 @@ export function Packages({ onContactClick }: PackagesProps) {
               </div>
 
               <p
-                className={`text-5xl sm:text-6xl font-medium tracking-tight mb-1 ${
+                className={`text-4xl lg:text-5xl font-medium tracking-tight mb-1 ${
                   tier.highlight ? 'text-brand' : 'text-white'
                 }`}
               >

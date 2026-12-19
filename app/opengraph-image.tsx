@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Adnan Studios — landing page design and development studio'
+export const alt = 'Adnan Studios — product and conversion design and development studio'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -58,7 +58,7 @@ export default function OpenGraphImage() {
               color: 'rgba(255,255,255,0.45)',
             }}
           >
-            Landing Page Design Studio
+            Product & Conversion Studio
           </div>
         </div>
         <div
@@ -91,7 +91,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.05,
             }}
           >
-            Landing pages designed to convert.
+            Product & conversion, designed to ship.
           </div>
           <div
             style={{
@@ -103,7 +103,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.35,
             }}
           >
-            Figma to a live Next.js or WordPress page. Packages from $1K.
+            Strategy, UX/UI, and production engineering. Packages from $5,000.
           </div>
         </div>
         <div

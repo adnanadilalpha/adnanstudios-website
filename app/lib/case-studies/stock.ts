@@ -96,7 +96,7 @@ export const stock: CaseStudyData = {
         'No. MWS is a private subscriber product, so this case study does not link a public live demo.',
     },
   ],
-  relatedSlugs: ['deaftawk', 'quizwiz', 'hourcess'],
+  relatedSlugs: ['quizwiz', 'pencils-before-pixels', 'dubdubai'],
   relatedServices: [
     { label: 'SaaS landing page design', href: '/saas-landing-page-design' },
     { label: 'Landing page design services', href: '/landing-page-design' },

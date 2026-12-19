@@ -53,21 +53,21 @@ export const landingPageRedesign: ServicePageData = {
     },
     {
       title: 'Rebuild & replace',
-      body: 'Implement on Next.js or WordPress and swap the underperforming experience carefully.',
+      body: 'Implement on Next.js, WordPress, Flutter, or Framer and replace the underperforming experience carefully.',
     },
   ],
   proof: [
     {
-      title: 'Moodia',
-      industry: 'Health product surfaces',
-      body: 'Rebuilt trust-first homepage and multi-audience paths for a mental-health platform.',
-      href: '/case-studies/moodia',
+      title: 'QuizWiz',
+      industry: 'Product conversion',
+      body: 'Conversion rose from 17% to 54%, alongside about 60K monthly visits and a 4.7 rating.',
+      href: '/case-studies/quizwiz',
     },
     {
-      title: 'DeafTawk',
-      industry: 'Enterprise product',
-      body: 'Clarified complex accessibility product flows into usable enterprise experiences.',
-      href: '/case-studies/deaftawk',
+      title: 'MWS',
+      industry: 'FinTech product',
+      body: 'Subscriber product rebuilt around a clear access boundary, now at 142+ paid users.',
+      href: '/case-studies/stock',
     },
     {
       title: 'Pencils Before Pixels',

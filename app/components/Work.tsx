@@ -14,24 +14,6 @@ interface WorkProps {
 
 const workData = [
   {
-    id: 'hourcess',
-    title: 'Hourcess',
-    category: 'iOS',
-    year: "'26",
-    image: '/hourcess/cover.webp',
-    caseStudy: '/case-studies/hourcess',
-    liveUrl: 'https://hourcess.vercel.app',
-  },
-  {
-    id: 'pencils-before-pixels',
-    title: 'Pencils Before Pixels',
-    category: 'Advocacy',
-    year: "'26",
-    image: '/pencils-before-pixels/cover.webp',
-    caseStudy: '/case-studies/pencils-before-pixels',
-    liveUrl: 'https://www.pencilsbeforepixels.org/',
-  },
-  {
     id: 'dubdubai',
     title: 'DubDubai',
     category: 'Marketplace',
@@ -42,19 +24,11 @@ const workData = [
   },
   {
     id: 'ican',
-    title: 'iCan',
+    title: 'iCan Tutoring',
     category: 'EdTech',
     year: "'23",
     image: '/images/ican.webp',
     liveUrl: 'https://www.icantutoring.co.uk/',
-  },
-  {
-    id: 'moodia',
-    title: 'Moodia',
-    category: 'Health',
-    year: "'25",
-    image: '/images/moodia.webp',
-    caseStudy: '/case-studies/moodia',
   },
 ];
 
@@ -161,7 +135,7 @@ export function Work({ onContactClick }: WorkProps) {
                       loading="lazy"
                     />
                   </div>
-                  <h3 className="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-white/80 group-hover:text-white group-hover:translate-x-2 transition-all duration-300 truncate">
+                  <h3 className="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-white/80 group-hover:text-white group-hover:translate-x-2 transition-all duration-300">
                     {project.title}
                   </h3>
                 </div>

@@ -28,8 +28,8 @@ const PROJECT_TYPES = [
 ];
 
 const BUDGETS = [
-  { value: '1k', label: '$1K' },
-  { value: '3k', label: '$3K' },
+  { value: '5,000', label: '$5,000' },
+  { value: '15,000', label: '$15,000' },
   { value: 'custom', label: 'Custom' },
 ];
 

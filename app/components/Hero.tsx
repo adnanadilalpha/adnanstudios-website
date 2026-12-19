@@ -2,7 +2,6 @@
 
 import { useLayoutEffect, useRef } from 'react';
 import dynamic from 'next/dynamic';
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { gsap } from 'gsap';
 import { Marquee } from './ui/Marquee';
@@ -21,14 +20,11 @@ interface HeroProps {
 }
 
 const clients = [
-  'DeafTawk',
   'QuizWiz',
+  'MWS',
   'Pencils Before Pixels',
   'DubDubai',
-  'Hourcess',
   'iCan Tutoring',
-  'MWS',
-  'Moodia',
 ];
 
 const hudTags = [
@@ -41,7 +37,7 @@ const hudTags = [
 export function Hero({
   onContactClick,
   headline =
-    'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
+    'Founder-led design and development for startups and SaaS teams. Strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer.',
   animate = true,
 }: HeroProps) {
   const scopeRef = useRef<HTMLElement>(null);
@@ -108,7 +104,7 @@ export function Hero({
         <p className="hero-eyebrow flex items-center gap-2 mb-5">
           <span className="w-1 h-1 rounded-full bg-brand" />
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">
-            Landing page design studio
+            Product & conversion studio
           </span>
         </p>
 
@@ -118,13 +114,13 @@ export function Hero({
           </span>
           <span className="block overflow-hidden">
             <span className="hero-word inline-block">
-              Landing pages designed to{' '}
-              <span className="text-brand">convert.</span>
+              Product &{' '}
+              <span className="text-brand">conversion,</span>
             </span>
           </span>
           <span className="block overflow-hidden">
             <span className="hero-word inline-block text-[0.72em] text-white/70">
-              Built to perform.
+              designed to ship.
             </span>
           </span>
         </h1>
@@ -141,12 +137,12 @@ export function Hero({
             Start a project
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
           </button>
-          <Link
-            href="/landing-page-design"
+          <button
+            onClick={() => scrollToSection('services')}
             className="hero-cta inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-white/15 text-sm font-medium text-white/70 hover:text-white hover:border-white/35 transition-colors"
           >
-            Landing page services
-          </Link>
+            What we ship
+          </button>
           <button
             onClick={() => scrollToSection('projects')}
             className="hero-cta inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-white/15 text-sm font-medium text-white/70 hover:text-white hover:border-white/35 transition-colors"

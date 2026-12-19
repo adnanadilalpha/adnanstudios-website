@@ -17,7 +17,7 @@ export const SiteSettings: GlobalConfig = {
       label: 'Hero subheadline',
       required: true,
       defaultValue:
-        'Conversion-focused landing page design and development for startups, SaaS, and ecommerce. One person from Figma to a live page.',
+        'Founder-led design and development for startups and SaaS teams. Strategy, conversion and onboarding UX/UI, and production engineering in Next.js, Flutter, WordPress, or Framer.',
       admin: {
         description:
           'The line below the main headline on the homepage hero.',

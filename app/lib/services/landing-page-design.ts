@@ -5,7 +5,7 @@ export const landingPageDesign: ServicePageData = {
   title: 'Landing Page Design Services',
   metaTitle: 'Landing Page Design Services | Adnan Studios',
   metaDescription:
-    'Landing page design services for startups and SaaS. Conversion-focused Figma UX plus a live Next.js or WordPress build — Zero Handoff from $1K.',
+    'Landing page design from Adnan Studios, a founder-led Product & Conversion studio. Figma UX/UI plus a live Next.js, WordPress, or Framer build. Packages from $5,000.',
   keywords: [
     'landing page design services',
     'landing page design agency',
@@ -18,7 +18,7 @@ export const landingPageDesign: ServicePageData = {
   h1: 'Landing pages designed to convert.',
   h1Accent: 'Built to perform.',
   summary:
-    'Adnan Studios is a conversion-focused landing page design and development studio. You get Figma UX/UI and a production page in Next.js or WordPress from the same person — no designer-to-developer handoff.',
+    'Adnan Studios is a founder-led Product & Conversion studio. This engagement is landing page design and development: Figma UX/UI and a production page in Next.js, WordPress, or Framer from the same studio.',
   primaryCta: 'Start a landing page project',
   secondaryCtaLabel: 'See pricing',
   secondaryCtaHref: '/#packages',
@@ -33,7 +33,7 @@ export const landingPageDesign: ServicePageData = {
     },
     {
       title: 'Live development',
-      body: 'Implemented in Next.js or WordPress (or Flutter web when the product needs it). Same person who designed it ships it.',
+      body: 'Implemented in Next.js, WordPress, Flutter, or Framer. The same studio that designed it ships it.',
     },
     {
       title: 'Performance & accessibility pass',
@@ -80,10 +80,10 @@ export const landingPageDesign: ServicePageData = {
       href: '/case-studies/quizwiz',
     },
     {
-      title: 'Hourcess',
-      industry: 'Product waitlist',
-      body: 'Studio-built anti-scroll iOS product with a live marketing/waitlist experience.',
-      href: '/case-studies/hourcess',
+      title: 'MWS',
+      industry: 'FinTech product',
+      body: 'Subscriber product experience now supporting 142+ paid users.',
+      href: '/case-studies/stock',
     },
   ],
   capabilities: [
@@ -92,13 +92,13 @@ export const landingPageDesign: ServicePageData = {
     'Campaign and advocacy landing pages',
     'Pricing and demo CTA pages',
     'Landing page redesigns',
-    'Figma → Next.js or WordPress',
+    'Figma → Next.js, WordPress, or Framer',
   ],
   faqs: [
     {
       question: 'What do landing page design services include?',
       answer:
-        'Briefing, conversion-focused UX, Figma UI, responsive build in Next.js or WordPress, form/CTA wiring, and a launch QA pass. Copy collaboration is included; full-time CRO testing programs are not.',
+        'Briefing, conversion-focused UX, Figma UI, a responsive build in Next.js, WordPress, or Framer, form/CTA wiring, and a launch QA pass. Copy collaboration is included; full-time CRO testing programs are not.',
     },
     {
       question: 'How is Adnan Studios different from a design-only agency?',
@@ -108,7 +108,7 @@ export const landingPageDesign: ServicePageData = {
     {
       question: 'How much does landing page design cost?',
       answer:
-        'Starter packages begin at $1,000 for a landing page or small MVP slice. Pro at $3,000 covers a larger product MVP with post-launch support. Custom scopes are quoted per project.',
+        'Starter is $5,000 over 4–6 weeks for a Product Sprint, Conversion & Onboarding Redesign, or focused MVP slice. Professional is $15,000 over 6–8 weeks for a Full MVP Build or Product Redesign & Rebuild. Enterprise is custom.',
     },
     {
       question: 'Do you guarantee conversion rate increases?',
@@ -118,7 +118,7 @@ export const landingPageDesign: ServicePageData = {
     {
       question: 'What tech stack do you use for landing pages?',
       answer:
-        'Figma for design. Production builds in Next.js for marketing sites and web apps, or WordPress for CMS-driven pages. Flutter web when the product surface requires it.',
+        'Figma for design. Production builds in Next.js, Flutter, WordPress, or Framer, chosen for the product.',
     },
   ],
   relatedServices: [

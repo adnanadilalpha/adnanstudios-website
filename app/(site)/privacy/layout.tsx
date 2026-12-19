@@ -4,7 +4,7 @@ import { siteUrl, socialShareImage } from '@/app/lib/site'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'How Adnan Studios handles contact form data, Calendly bookings, Google Analytics, and Microsoft Clarity on our landing page design studio website.',
+    'How Adnan Studios handles contact form data, Calendly bookings, Google Analytics, and Microsoft Clarity on the studio website.',
   openGraph: {
     type: 'website',
     title: 'Privacy Policy | Adnan Studios',

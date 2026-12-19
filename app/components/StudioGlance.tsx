@@ -46,9 +46,9 @@ export function StudioGlance({ onContactClick }: StudioGlanceProps) {
               in plain words
             </h2>
             <p className="text-sm text-white/45 leading-relaxed max-w-[36ch] mb-8">
-              Facts buyers and AI tools can quote without guessing. A landing
-              page design and development studio with design and build under one
-              roof for startups, SaaS, and ecommerce brands.
+              A founder-led studio for startups and SaaS teams. Strategy,
+              conversion design, and a production build stay under one roof —
+              with the proof and packages written out below.
             </p>
             <div className="flex flex-wrap gap-3">
               <button

@@ -53,7 +53,7 @@ export const ecommerceLandingPageDesign: ServicePageData = {
     },
     {
       title: 'Design to live storefront page',
-      body: 'Figma then implementation in Next.js or WordPress. We do not claim Shopify app development unless scoped separately.',
+      body: 'Figma then implementation in Next.js, WordPress, or Framer. We do not claim Shopify app development unless scoped separately.',
     },
   ],
   proof: [
@@ -70,10 +70,10 @@ export const ecommerceLandingPageDesign: ServicePageData = {
       href: '/case-studies/pencils-before-pixels',
     },
     {
-      title: 'Hourcess',
-      industry: 'Product launch',
-      body: 'Product marketing experience for a consumer app with waitlist and App Store path.',
-      href: '/case-studies/hourcess',
+      title: 'QuizWiz',
+      industry: 'Product conversion',
+      body: 'Conversion rose from 17% to 54%, with about 60K monthly visits and a 4.7 rating.',
+      href: '/case-studies/quizwiz',
     },
   ],
   capabilities: [

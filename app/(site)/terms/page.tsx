@@ -48,15 +48,15 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl sm:text-3xl font-semibold mb-4">Services</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Adnan Studios provides{' '}
+                Adnan Studios provides product and conversion design, production engineering,{' '}
                 <Link href="/landing-page-design" className="text-gray-900 underline underline-offset-2">
-                  landing page design services
+                  landing page design
                 </Link>
-                ,{' '}
+                , and{' '}
                 <Link href="/landing-page-development" className="text-gray-900 underline underline-offset-2">
-                  landing page development
+                  development
                 </Link>
-                , UX strategy, and related product work. All services are provided subject to separate service agreements that will be executed prior to the commencement of work. See the{' '}
+                . All services are provided subject to separate service agreements that will be executed prior to the commencement of work. See the{' '}
                 <Link href="/" className="text-gray-900 underline underline-offset-2">
                   homepage
                 </Link>{' '}

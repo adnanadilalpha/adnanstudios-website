@@ -9,22 +9,22 @@ import { breadcrumbSchema } from '@/app/lib/schema'
 import { siteUrl, socialShareImage } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Landing Page & Product Design Case Studies',
+  title: 'Product & Conversion Case Studies',
   description:
-    'Case studies from Adnan Studios spanning landing pages, SaaS, and product work: DeafTawk, QuizWiz, MWS, Moodia, Pencils Before Pixels, DubDubai, and Hourcess.',
+    'Case studies from Adnan Studios: QuizWiz, MWS, Pencils Before Pixels, and DubDubai. Product and conversion work designed and shipped under one roof.',
   openGraph: {
-    title: 'Landing Page & Product Design Case Studies | Adnan Studios',
+    title: 'Product & Conversion Case Studies | Adnan Studios',
     description:
-      'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
+      'Selected product and conversion case studies designed and shipped end to end at Adnan Studios.',
     url: `${siteUrl}/case-studies`,
     type: 'website',
     images: [socialShareImage],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Landing Page & Product Design Case Studies | Adnan Studios',
+    title: 'Product & Conversion Case Studies | Adnan Studios',
     description:
-      'Selected landing page and product case studies designed and shipped end to end at Adnan Studios.',
+      'Selected product and conversion case studies designed and shipped end to end at Adnan Studios.',
     images: [socialShareImage.url],
   },
   alternates: {
@@ -36,9 +36,9 @@ export default function CaseStudiesIndexPage() {
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Landing Page & Product Design Case Studies',
+    name: 'Product & Conversion Case Studies',
     description:
-      'Case studies from Adnan Studios covering landing page design, SaaS product work, and Zero Handoff development.',
+      'Case studies from Adnan Studios covering product design, conversion work, and Zero Handoff development.',
     url: `${siteUrl}/case-studies`,
     isPartOf: {
       '@type': 'WebSite',
@@ -94,7 +94,7 @@ export default function CaseStudiesIndexPage() {
               <h1 className="display-lg text-white">Case studies</h1>
             </div>
             <p className="text-sm text-white/35 max-w-sm lg:text-right leading-relaxed">
-              Product design and development case studies — Figma to production, no handoff gap.
+              Product and conversion case studies — strategy, UX/UI, and production, no handoff gap.
             </p>
           </div>
 

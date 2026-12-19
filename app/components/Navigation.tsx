@@ -311,7 +311,7 @@ export function Navigation({ onContactClick, variant = 'home' }: NavigationProps
             >
               {[
                 ...navItems,
-                { label: 'Landing page services', id: '__services' },
+                { label: 'Service pages', id: '__services' },
                 { label: 'Case studies', id: '__cases' },
                 { label: 'Insights', id: '__insights' },
               ].map((item, i) => {
