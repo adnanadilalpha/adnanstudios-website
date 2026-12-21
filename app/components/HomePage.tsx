@@ -21,11 +21,25 @@ interface HomePageProps {
   content: SiteContent;
 }
 
+const LOADER_SESSION_KEY = 'adnan-home-loader-seen';
+
+function hasSeenHomeLoader() {
+  if (typeof window === 'undefined') return false;
+  try {
+    return sessionStorage.getItem(LOADER_SESSION_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
 export function HomePage({ content }: HomePageProps) {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [contactPrefill, setContactPrefill] = useState<ContactPrefill | null>(null);
+  // Start false on server + client to avoid hydration mismatch; skip the
+  // intro loader on soft-nav returns after the first visit this session.
   const [loaderDone, setLoaderDone] = useState(false);
   const [heroReady, setHeroReady] = useState(false);
+  const [showLoader, setShowLoader] = useState(false);
 
   const openContactModal = useCallback((prefill?: ContactPrefill) => {
     setContactPrefill(prefill ?? null);
@@ -37,8 +51,22 @@ export function HomePage({ content }: HomePageProps) {
   }, []);
 
   const handleLoaderComplete = useCallback(() => {
+    try {
+      sessionStorage.setItem(LOADER_SESSION_KEY, '1');
+    } catch {
+      /* ignore quota / private mode */
+    }
     setLoaderDone(true);
     setHeroReady(true);
+  }, []);
+
+  useEffect(() => {
+    if (hasSeenHomeLoader()) {
+      setLoaderDone(true);
+      setHeroReady(true);
+      return;
+    }
+    setShowLoader(true);
   }, []);
 
   useEffect(() => {
@@ -49,7 +77,7 @@ export function HomePage({ content }: HomePageProps) {
 
   return (
     <ScrollProvider>
-      {!loaderDone && <PageLoader onComplete={handleLoaderComplete} />}
+      {showLoader && !loaderDone && <PageLoader onComplete={handleLoaderComplete} />}
 
       <div className="min-h-screen bg-background font-sans text-foreground">
         <Navigation onContactClick={openContactModal} />
@@ -58,12 +86,12 @@ export function HomePage({ content }: HomePageProps) {
           headline={content.heroHeadline}
           animate={heroReady}
         />
-        <MetricStrip />
+        <MetricStrip ready={loaderDone} />
         <StudioGlance onContactClick={openContactModal} />
-        <Services />
-        <FeaturedWork />
+        <Services ready={loaderDone} />
+        <FeaturedWork ready={loaderDone} />
         <Work onContactClick={openContactModal} />
-        <Packages onContactClick={openContactModal} />
+        <Packages onContactClick={openContactModal} ready={loaderDone} />
         <FAQ items={content.faqItems} />
         <Footer onContactClick={openContactModal} />
 

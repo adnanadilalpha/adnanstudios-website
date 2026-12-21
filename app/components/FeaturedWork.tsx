@@ -80,7 +80,11 @@ const projects: Project[] = [
 
 const DESKTOP_PIN_QUERY = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
 
-export function FeaturedWork() {
+interface FeaturedWorkProps {
+  ready?: boolean;
+}
+
+export function FeaturedWork({ ready = true }: FeaturedWorkProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const pinRef = useRef<HTMLDivElement>(null);
   const [isPinned, setIsPinned] = useState(false);
@@ -88,7 +92,7 @@ export function FeaturedWork() {
   useLayoutEffect(() => {
     const section = sectionRef.current;
     const pin = pinRef.current;
-    if (!section || !pin) return;
+    if (!section || !pin || !ready) return;
 
     const mm = gsap.matchMedia();
 
@@ -192,7 +196,7 @@ export function FeaturedWork() {
     });
 
     return () => mm.revert();
-  }, []);
+  }, [ready]);
 
   return (
     <section

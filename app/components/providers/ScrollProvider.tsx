@@ -61,7 +61,11 @@ export function ScrollProvider({ children }: ScrollProviderProps) {
       gsap.ticker.remove(tickerCallback);
       lenis.destroy();
       lenisRef.current = null;
+      // Kill + clear residual pin/inline styles so soft-nav remounts start clean
       ScrollTrigger.getAll().forEach((t) => t.kill());
+      ScrollTrigger.clearScrollMemory?.();
+      document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
     };
   }, []);
 

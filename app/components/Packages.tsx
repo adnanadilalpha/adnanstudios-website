@@ -13,6 +13,7 @@ export type PackageTierId = 'starter' | 'professional' | 'enterprise';
 
 interface PackagesProps {
   onContactClick: (prefill?: ContactPrefill) => void;
+  ready?: boolean;
 }
 
 export const packageTiers = [
@@ -74,12 +75,12 @@ export const packageTiers = [
   },
 ];
 
-export function Packages({ onContactClick }: PackagesProps) {
+export function Packages({ onContactClick, ready = true }: PackagesProps) {
   const sectionRef = useRef<HTMLElement>(null);
 
   useLayoutEffect(() => {
     const section = sectionRef.current;
-    if (!section) return;
+    if (!section || !ready) return;
 
     const prefersReducedMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)'
@@ -91,9 +92,10 @@ export function Packages({ onContactClick }: PackagesProps) {
         return;
       }
 
-      gsap.from('.tier-card', {
-        y: 40,
-        opacity: 0,
+      gsap.set('.tier-card', { y: 40, opacity: 0 });
+      gsap.to('.tier-card', {
+        y: 0,
+        opacity: 1,
         duration: 0.8,
         stagger: 0.1,
         ease: 'power3.out',
@@ -116,7 +118,7 @@ export function Packages({ onContactClick }: PackagesProps) {
     }, section);
 
     return () => ctx.revert();
-  }, []);
+  }, [ready]);
 
   return (
     <section

@@ -22,12 +22,16 @@ const metrics: Metric[] = [
   { display: 'Judge', label: 'Orpetron awards', compact: true },
 ];
 
-export function MetricStrip() {
+interface MetricStripProps {
+  ready?: boolean;
+}
+
+export function MetricStrip({ ready = true }: MetricStripProps) {
   const ref = useRef<HTMLDivElement>(null);
 
   useLayoutEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el || !ready) return;
 
     const prefersReducedMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)'
@@ -35,9 +39,10 @@ export function MetricStrip() {
     if (prefersReducedMotion) return;
 
     const ctx = gsap.context(() => {
-      gsap.from('.metric-item', {
-        y: 24,
-        opacity: 0,
+      gsap.set('.metric-item', { y: 24, opacity: 0 });
+      gsap.to('.metric-item', {
+        y: 0,
+        opacity: 1,
         duration: 0.7,
         stagger: 0.08,
         ease: 'power3.out',
@@ -60,7 +65,7 @@ export function MetricStrip() {
     }, el);
 
     return () => ctx.revert();
-  }, []);
+  }, [ready]);
 
   return (
     <section

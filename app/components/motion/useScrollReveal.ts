@@ -40,7 +40,6 @@ export function useScrollReveal(
 
     const ctx = gsap.context(() => {
       gsap.set(elements, { opacity: 0, y });
-
       gsap.to(elements, {
         opacity: 1,
         y: 0,

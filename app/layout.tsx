@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { fontBody, fontDisplay, fontMono } from './fonts'
+import { ApolloTracker } from './components/ApolloTracker'
 import { GoogleAnalytics } from './components/GoogleAnalytics'
 import { MicrosoftClarity } from './components/MicrosoftClarity'
 import {
@@ -140,6 +141,7 @@ export default function RootLayout({
         {children}
         <GoogleAnalytics />
         <MicrosoftClarity />
+        <ApolloTracker />
         <Analytics />
         <SpeedInsights />
       </body>

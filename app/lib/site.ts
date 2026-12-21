@@ -21,6 +21,8 @@ export const siteConfig = {
   gaId: 'G-Q8QVJBXH5Z',
   /** Microsoft Clarity project ID (Settings → Overview). Empty disables Clarity. */
   clarityId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || '',
+  /** Apollo.io website tracker app ID. Empty disables Apollo. */
+  apolloAppId: process.env.NEXT_PUBLIC_APOLLO_APP_ID || '',
   calendlyUrl: 'https://calendly.com/adnanstudios',
   contactEmail: process.env.CONTACT_EMAIL || 'hello@adnanstudios.com',
   adminEmail: process.env.CONTACT_ADMIN_EMAIL || 'hello@adnanstudios.com',

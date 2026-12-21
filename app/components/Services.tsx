@@ -9,7 +9,12 @@ gsap.registerPlugin(ScrollTrigger);
 
 const CODE_LINES = ['<Ship', '  to="prod"', '/>'];
 
-export function Services() {
+interface ServicesProps {
+  /** Wait for home PageLoader so ScrollTrigger measures against the real scrollport */
+  ready?: boolean;
+}
+
+export function Services({ ready = true }: ServicesProps) {
   const sectionRef = useRef<HTMLElement>(null);
 
   const handleTileMove = useCallback(
@@ -24,7 +29,7 @@ export function Services() {
 
   useLayoutEffect(() => {
     const section = sectionRef.current;
-    if (!section) return;
+    if (!section || !ready) return;
 
     const prefersReducedMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)'
@@ -32,9 +37,10 @@ export function Services() {
     if (prefersReducedMotion) return;
 
     const ctx = gsap.context(() => {
-      gsap.from('.bento-tile', {
-        y: 40,
-        opacity: 0,
+      gsap.set('.bento-tile', { y: 40, opacity: 0 });
+      gsap.to('.bento-tile', {
+        y: 0,
+        opacity: 1,
         duration: 0.8,
         stagger: 0.1,
         ease: 'power3.out',
@@ -153,7 +159,7 @@ export function Services() {
     }, section);
 
     return () => ctx.revert();
-  }, []);
+  }, [ready]);
 
   return (
     <section
